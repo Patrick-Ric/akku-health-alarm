@@ -42,9 +42,16 @@ Builds:
     gradle:
       - yes
 
+  - versionName: '1.05'
+    versionCode: 7
+    commit: 0684b69c77bfe4f53d96c454c00d4a506500a495
+    subdir: app
+    gradle:
+      - yes
+
 AllowedAPKSigningKeys: 0290aabc0607b5ba98d1fbf67e8f03b166d04f2d6545634f99030278c60546a1
 
 AutoUpdateMode: Version
 UpdateCheckMode: Tags
-CurrentVersion: '1.04'
-CurrentVersionCode: 6
+CurrentVersion: '1.05'
+CurrentVersionCode: 7
