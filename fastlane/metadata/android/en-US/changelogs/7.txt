@@ -1,0 +1,2 @@
+1.05:
+• The notification about low battery capacity that suggested a replacement is gone: the measured capacity is only an estimate. It is still shown under "Health", with its ± uncertainty.

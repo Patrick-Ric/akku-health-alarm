@@ -1,0 +1,2 @@
+1.05:
+• Die Benachrichtigung bei gesunkener Akku-Kapazität, die einen Tausch nahelegte, gibt es nicht mehr: Die gemessene Kapazität ist nur eine Schätzung. Unter „Gesundheit“ steht sie weiterhin, mit ±-Unsicherheit.
