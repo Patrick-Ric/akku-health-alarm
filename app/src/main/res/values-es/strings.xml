@@ -183,9 +183,6 @@
     <string name="session_cycles">%s ciclos</string>
     <string name="capacity_trend">Capacidad a lo largo del tiempo</string>
     <string name="measures_title">Valores actuales</string>
-    <string name="channel_hints">Consejos</string>
-    <string name="hint_capacity_title">Capacidad de la batería solo %d %%</string>
-    <string name="hint_capacity_text">La batería solo almacena unos %1$s de %2$s. Puede merecer la pena cambiarla.</string>
     <string name="sessions_count">Cargas</string>
     <string name="measures_hint">Toca un valor enmarcado para ver su curva.</string>
     <string name="health_counter_from_level">Este teléfono calcula su contador de carga solo a partir del porcentaje, por lo que no puede mostrar el desgaste. Por eso la aplicación mide ella misma la corriente de carga; es menos preciso.</string>

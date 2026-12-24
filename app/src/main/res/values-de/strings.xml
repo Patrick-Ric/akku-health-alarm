@@ -181,9 +181,6 @@
     <string name="session_cycles">%s Zyklen</string>
     <string name="capacity_trend">Kapazität im Lauf der Zeit</string>
     <string name="measures_title">Aktuelle Messwerte</string>
-    <string name="channel_hints">Hinweise</string>
-    <string name="hint_capacity_title">Akku-Kapazität nur noch %d %%</string>
-    <string name="hint_capacity_text">Der Akku fasst nur noch etwa %1$s von %2$s. Ein Tausch kann sich lohnen.</string>
     <string name="sessions_count">Ladungen</string>
     <string name="measures_hint">Tippe auf einen umrandeten Wert, um seine Kurve zu sehen.</string>
     <string name="health_counter_from_level">Der Ladezähler dieses Handys wird nur aus dem Prozentstand berechnet und kann deshalb keine Alterung zeigen. Die App misst darum selbst den Ladestrom – das ist ungenauer.</string>

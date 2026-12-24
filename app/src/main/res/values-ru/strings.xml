@@ -185,9 +185,6 @@
     <string name="session_cycles">%s циклов</string>
     <string name="capacity_trend">Ёмкость со временем</string>
     <string name="measures_title">Текущие значения</string>
-    <string name="channel_hints">Подсказки</string>
-    <string name="hint_capacity_title">Ёмкость батареи всего %d %%</string>
-    <string name="hint_capacity_text">Батарея вмещает лишь около %1$s из %2$s. Замена может иметь смысл.</string>
     <string name="sessions_count">Зарядки</string>
     <string name="measures_hint">Коснитесь значения в рамке, чтобы увидеть его кривую.</string>
     <string name="health_counter_from_level">Этот телефон вычисляет счётчик заряда только из процента, поэтому счётчик не может показать износ. Поэтому приложение само измеряет ток зарядки; это менее точно.</string>

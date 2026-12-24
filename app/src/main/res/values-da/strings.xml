@@ -181,9 +181,6 @@
     <string name="session_cycles">%s cyklusser</string>
     <string name="capacity_trend">Kapacitet over tid</string>
     <string name="measures_title">Aktuelle værdier</string>
-    <string name="channel_hints">Tips</string>
-    <string name="hint_capacity_title">Batterikapacitet kun %d %%</string>
-    <string name="hint_capacity_text">Batteriet rummer kun ca. %1$s af %2$s. En udskiftning kan betale sig.</string>
     <string name="sessions_count">Opladninger</string>
     <string name="measures_hint">Tryk på en indrammet værdi for at se dens kurve.</string>
     <string name="health_counter_from_level">Denne telefon beregner sin ladetæller kun ud fra procenten, så tælleren kan ikke vise slid. Appen måler derfor selv ladestrømmen; det er mindre præcist.</string>

@@ -181,9 +181,6 @@
     <string name="session_cycles">%s κύκλοι</string>
     <string name="capacity_trend">Χωρητικότητα στον χρόνο</string>
     <string name="measures_title">Τρέχουσες τιμές</string>
-    <string name="channel_hints">Συμβουλές</string>
-    <string name="hint_capacity_title">Χωρητικότητα μπαταρίας μόνο %d %%</string>
-    <string name="hint_capacity_text">Η μπαταρία χωράει πλέον μόνο περίπου %1$s από %2$s. Μια αντικατάσταση ίσως αξίζει.</string>
     <string name="sessions_count">Φορτίσεις</string>
     <string name="measures_hint">Πάτησε μια τιμή με πλαίσιο για να δεις την καμπύλη της.</string>
     <string name="health_counter_from_level">Αυτό το τηλέφωνο υπολογίζει τον μετρητή φόρτισης μόνο από το ποσοστό, οπότε ο μετρητής δεν μπορεί να δείξει φθορά. Γι’ αυτό η εφαρμογή μετρά μόνη της το ρεύμα φόρτισης· αυτό είναι λιγότερο ακριβές.</string>

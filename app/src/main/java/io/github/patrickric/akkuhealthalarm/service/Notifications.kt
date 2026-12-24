@@ -33,13 +33,12 @@ object Notifications {
     const val CH_STATUS = "battery_status"
     private const val CH_STATUS_OLD = "status"
     const val CH_ALARM = "alarm"
-    const val CH_HINTS = "hints"
-    private const val ID_CAPACITY_HINT = 30
     const val ID_STATUS = 1
 
     private fun alarmId(type: AlarmType) = 10 + type.ordinal
 
     fun createChannels(context: Context) {
+        removeCapacityHint(context)
         if (Build.VERSION.SDK_INT < 26) return
         val nm = context.getSystemService(NotificationManager::class.java) ?: return
         // Refused while a foreground service still shows a notification of it; then next time.
@@ -59,9 +58,20 @@ object Notifications {
                         setSound(null, null)
                         enableVibration(false)
                     },
-                NotificationChannel(CH_HINTS, context.getString(R.string.channel_hints), NotificationManager.IMPORTANCE_LOW),
             ),
         )
+    }
+
+    /**
+     * Up to 1.04 the app suggested a battery replacement at low measured capacity. The hint is gone;
+     * this clears what an update leaves behind: a hint still shown, its channel and its stored flag.
+     */
+    private fun removeCapacityHint(context: Context) {
+        NotificationManagerCompat.from(context).cancel(30)
+        if (Build.VERSION.SDK_INT >= 26) {
+            context.getSystemService(NotificationManager::class.java)?.deleteNotificationChannel("hints")
+        }
+        context.deleteSharedPreferences("hints")
     }
 
     private fun openApp(context: Context): PendingIntent = PendingIntent.getActivity(
@@ -176,27 +186,6 @@ object Notifications {
             }
             .build()
         notify(context, alarmId(type), n)
-    }
-
-    fun showCapacityHint(context: Context, estimateMah: Int, designMah: Int) {
-        val percent = estimateMah * 100 / designMah
-        val n = NotificationCompat.Builder(context, CH_HINTS)
-            .setSmallIcon(R.drawable.ic_stat_battery)
-            .setContentTitle(context.getString(R.string.hint_capacity_title, percent))
-            .setContentText(
-                context.getString(R.string.hint_capacity_text, Format.milliAmpHours(estimateMah), Format.milliAmpHours(designMah)),
-            )
-            .setStyle(
-                NotificationCompat.BigTextStyle().bigText(
-                    context.getString(R.string.hint_capacity_text, Format.milliAmpHours(estimateMah), Format.milliAmpHours(designMah)),
-                ),
-            )
-            .setSilent(true)
-            .setAutoCancel(true)
-            .setContentIntent(openApp(context))
-            .setColor(ContextCompat.getColor(context, R.color.brand))
-            .build()
-        notify(context, ID_CAPACITY_HINT, n)
     }
 
     fun cancelAlarm(context: Context, type: AlarmType) {

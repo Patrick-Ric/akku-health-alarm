@@ -183,9 +183,6 @@
     <string name="session_cycles">%s cicli</string>
     <string name="capacity_trend">Capacità nel tempo</string>
     <string name="measures_title">Valori attuali</string>
-    <string name="channel_hints">Suggerimenti</string>
-    <string name="hint_capacity_title">Capacità della batteria solo %d %%</string>
-    <string name="hint_capacity_text">La batteria contiene solo circa %1$s di %2$s. Una sostituzione può valere la pena.</string>
     <string name="sessions_count">Cariche</string>
     <string name="measures_hint">Tocca un valore incorniciato per vederne la curva.</string>
     <string name="health_counter_from_level">Questo telefono calcola il contatore di carica solo dalla percentuale, quindi non può mostrare l’usura. Per questo l’app misura da sola la corrente di carica; è meno preciso.</string>

@@ -183,9 +183,6 @@
     <string name="session_cycles">%s cicluri</string>
     <string name="capacity_trend">Capacitatea în timp</string>
     <string name="measures_title">Valori actuale</string>
-    <string name="channel_hints">Sfaturi</string>
-    <string name="hint_capacity_title">Capacitatea bateriei doar %d %%</string>
-    <string name="hint_capacity_text">Bateria mai stochează doar aproximativ %1$s din %2$s. O înlocuire ar putea merita.</string>
     <string name="sessions_count">Încărcări</string>
     <string name="measures_hint">Atinge o valoare încadrată pentru a vedea curba ei.</string>
     <string name="health_counter_from_level">Acest telefon calculează contorul de încărcare doar din procent, deci contorul nu poate arăta uzura. De aceea aplicația măsoară singură curentul de încărcare; este mai puțin precis.</string>

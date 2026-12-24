@@ -175,93 +175,90 @@
 174|%s döngü
 175|Zaman içinde kapasite
 176|Güncel değerler
-177|İpuçları
-178|Pil kapasitesi yalnızca %%%d
-179|Pil artık yalnızca yaklaşık %1$s / %2$s tutuyor. Değiştirmek değebilir.
-180|Şarjlar
-181|Eğrisini görmek için çerçeveli bir değere dokun.
-182|Bu telefon şarj sayacını yalnızca yüzdeden hesaplıyor, bu yüzden sayaç yıpranmayı gösteremez. Uygulama bu nedenle şarj akımını kendisi ölçer; bu daha az kesindir.
-183|dolu
-184|Uygulama etkin değildi · %s
-185|Güvenilirlik
-186|Tamam
-187|Ayrıca %s için:
-188|Genel olarak:
-189|Ayarları aç
-190|Bu sayfa telefonunda yok. Uygulama bilgileri açıldı; yukarıdaki adımları izle.
-191|Telefonun için daha fazla yardım (kopyalanacak bağlantı):
-192|Bağlantı kopyalandı
-193|%s telefonları için birkaç ayar daha gerekiyor.
-194|Göster
-195|Tamam
-196|Akku Health Alarm için otomatik başlatmaya izin ver.
-197|Ayarlar → Uygulamalar → Akku Health Alarm → Pil tasarrufu: "Kısıtlama yok".
-198|Son uygulamalar görünümünde uygulamaya basılı tut ve kilide dokun.
-199|Telefon Yöneticisi → Uygulama başlatma: Akku Health Alarm'ı "Manuel olarak yönet" yap ve üç anahtarı da aç.
-200|Eski telefonlar: Telefon Yöneticisi → "Kilit ekranında temizleme" veya "Korunan uygulamalar": Akku Health Alarm'ın kapatılmasına izin verme.
-201|Son uygulamalar görünümünde kilit görünene kadar uygulamayı aşağı çek.
-202|Ayarlar → Pil → Arka plan kullanım sınırları → "Hiç uyumayan uygulamalar" → Akku Health Alarm'ı ekle.
-203|Son uygulamalar görünümünde uygulama simgesine dokun ve "Bu uygulamayı kilitle"yi seç.
-204|Ayarlar → Uygulamalar → Akku Health Alarm → Pil: otomatik başlatmaya ve arka plan etkinliğine izin ver.
-205|"Arka planda dondur" ve "Anormal uygulamaları optimize et" seçeneklerini kapat.
+177|Şarjlar
+178|Eğrisini görmek için çerçeveli bir değere dokun.
+179|Bu telefon şarj sayacını yalnızca yüzdeden hesaplıyor, bu yüzden sayaç yıpranmayı gösteremez. Uygulama bu nedenle şarj akımını kendisi ölçer; bu daha az kesindir.
+180|dolu
+181|Uygulama etkin değildi · %s
+182|Güvenilirlik
+183|Tamam
+184|Ayrıca %s için:
+185|Genel olarak:
+186|Ayarları aç
+187|Bu sayfa telefonunda yok. Uygulama bilgileri açıldı; yukarıdaki adımları izle.
+188|Telefonun için daha fazla yardım (kopyalanacak bağlantı):
+189|Bağlantı kopyalandı
+190|%s telefonları için birkaç ayar daha gerekiyor.
+191|Göster
+192|Tamam
+193|Akku Health Alarm için otomatik başlatmaya izin ver.
+194|Ayarlar → Uygulamalar → Akku Health Alarm → Pil tasarrufu: "Kısıtlama yok".
+195|Son uygulamalar görünümünde uygulamaya basılı tut ve kilide dokun.
+196|Telefon Yöneticisi → Uygulama başlatma: Akku Health Alarm'ı "Manuel olarak yönet" yap ve üç anahtarı da aç.
+197|Eski telefonlar: Telefon Yöneticisi → "Kilit ekranında temizleme" veya "Korunan uygulamalar": Akku Health Alarm'ın kapatılmasına izin verme.
+198|Son uygulamalar görünümünde kilit görünene kadar uygulamayı aşağı çek.
+199|Ayarlar → Pil → Arka plan kullanım sınırları → "Hiç uyumayan uygulamalar" → Akku Health Alarm'ı ekle.
+200|Son uygulamalar görünümünde uygulama simgesine dokun ve "Bu uygulamayı kilitle"yi seç.
+201|Ayarlar → Uygulamalar → Akku Health Alarm → Pil: otomatik başlatmaya ve arka plan etkinliğine izin ver.
+202|"Arka planda dondur" ve "Anormal uygulamaları optimize et" seçeneklerini kapat.
+203|Uygulamayı son uygulamalar görünümünde kilitle.
+204|i Manager → Uygulama yöneticisi → Otomatik başlatma: Akku Health Alarm'ı aç.
+205|Ayarlar → Pil → Yüksek arka plan güç kullanımı: Akku Health Alarm'a izin ver.
 206|Uygulamayı son uygulamalar görünümünde kilitle.
-207|i Manager → Uygulama yöneticisi → Otomatik başlatma: Akku Health Alarm'ı aç.
-208|Ayarlar → Pil → Yüksek arka plan güç kullanımı: Akku Health Alarm'a izin ver.
+207|Ayarlar → Pil → Pil optimizasyonu: Akku Health Alarm'ı "Optimize etme" yap.
+208|Ayarlar → Pil → gelişmiş optimizasyonu kapat.
 209|Uygulamayı son uygulamalar görünümünde kilitle.
-210|Ayarlar → Pil → Pil optimizasyonu: Akku Health Alarm'ı "Optimize etme" yap.
-211|Ayarlar → Pil → gelişmiş optimizasyonu kapat.
-212|Uygulamayı son uygulamalar görünümünde kilitle.
-213|Telefonda Motorola'nın "Background app management" listesi varsa: orada Akku Health Alarm'ı aç. Ayarlardaki arama onu en hızlı bulur.
-214|Mümkünse uygulamayı son uygulamalar görünümünde kilitle.
-215|"Otomatik başlatma" ayarı varsa: Akku Health Alarm için izin ver.
-216|Mümkünse uygulamayı son uygulamalar görünümünde kilitle.
-217|sesli
-218|sessiz · gece sessizliği
-219|yalnızca titreşim · telefon sessizde
-220|sessiz · telefon sessizde
-221|yalnızca bildirim · ses ve konuşma kapalı
-222|ses başarısız
-223|İlk alarm: %1$s
-224|Son tekrar %1$s: %2$s
-225|ekran açık
-226|ekran kapalı
-227|bildirim ses düzeyi %1$d/%2$d
-228|alarm ses düzeyi %1$d/%2$d
-229|Rahatsız etmeyin açık
-230|ses odağı reddedildi
-231|%1$s sn çalındı
-232|erken durdu: %1$s / %2$s sn
-233|%1$s sn sonra kesildi
-234|oynatma hatası %1$s
-235|oynatma bitmedi
-236|hiçbir şey çalınmadı
-237|Dil
-238|Telefon dili
-239|Görünüm
-240|Sistem
-241|Açık
-242|Koyu
-243|Her şey ayarlandı
-244|Bu adımları tamamladım
-245|Daha az
-246|Daha fazla
-247|Standart
-248|Hızlı seçim %d
-249|Hızlı seçim %d'yi değiştir
-250|Geçerli aralığı kullan
-251|Sıfırla
-252|Değiştirmek için bir düğmeyi basılı tut
-253|Alarmı tekrarla
-254|Bir kez
-255|%d sn
-256|Pilde ve ekran kapalıyken Android buna yalnızca yaklaşık 9 dakikada bir izin verir.
-257|Sonraki alarm: %s sonra
-258|%s saatine kadar
-259|Şarj sürüyor
-260|%s itibarıyla
-261|şu ana kadar yaklaşık %s şarj edildi
-262|Kapasite ölçümü için %%%d daha. Ölçüm, çıkarıldığında yapılır.
-263|Ölçüm için yeterli. Kapasite, çıkarıldığında hesaplanır.
-264|ölçüm yok: yüzde 15'in altında
-265|ölçüm yok: kayıt kesildi
-266|ölçüm yok: değerler mantıksız
+210|Telefonda Motorola'nın "Background app management" listesi varsa: orada Akku Health Alarm'ı aç. Ayarlardaki arama onu en hızlı bulur.
+211|Mümkünse uygulamayı son uygulamalar görünümünde kilitle.
+212|"Otomatik başlatma" ayarı varsa: Akku Health Alarm için izin ver.
+213|Mümkünse uygulamayı son uygulamalar görünümünde kilitle.
+214|sesli
+215|sessiz · gece sessizliği
+216|yalnızca titreşim · telefon sessizde
+217|sessiz · telefon sessizde
+218|yalnızca bildirim · ses ve konuşma kapalı
+219|ses başarısız
+220|İlk alarm: %1$s
+221|Son tekrar %1$s: %2$s
+222|ekran açık
+223|ekran kapalı
+224|bildirim ses düzeyi %1$d/%2$d
+225|alarm ses düzeyi %1$d/%2$d
+226|Rahatsız etmeyin açık
+227|ses odağı reddedildi
+228|%1$s sn çalındı
+229|erken durdu: %1$s / %2$s sn
+230|%1$s sn sonra kesildi
+231|oynatma hatası %1$s
+232|oynatma bitmedi
+233|hiçbir şey çalınmadı
+234|Dil
+235|Telefon dili
+236|Görünüm
+237|Sistem
+238|Açık
+239|Koyu
+240|Her şey ayarlandı
+241|Bu adımları tamamladım
+242|Daha az
+243|Daha fazla
+244|Standart
+245|Hızlı seçim %d
+246|Hızlı seçim %d'yi değiştir
+247|Geçerli aralığı kullan
+248|Sıfırla
+249|Değiştirmek için bir düğmeyi basılı tut
+250|Alarmı tekrarla
+251|Bir kez
+252|%d sn
+253|Pilde ve ekran kapalıyken Android buna yalnızca yaklaşık 9 dakikada bir izin verir.
+254|Sonraki alarm: %s sonra
+255|%s saatine kadar
+256|Şarj sürüyor
+257|%s itibarıyla
+258|şu ana kadar yaklaşık %s şarj edildi
+259|Kapasite ölçümü için %%%d daha. Ölçüm, çıkarıldığında yapılır.
+260|Ölçüm için yeterli. Kapasite, çıkarıldığında hesaplanır.
+261|ölçüm yok: yüzde 15'in altında
+262|ölçüm yok: kayıt kesildi
+263|ölçüm yok: değerler mantıksız

@@ -350,7 +350,6 @@ class MonitorService : Service() {
         sessions.update(r, System.currentTimeMillis())?.let { finished ->
             scope.launch(Dispatchers.IO) {
                 app.db.dao().insertSession(finished)
-                checkCapacityHint()
             }
         }
         if (r.isPlugged && sampler?.isActive != true) {
@@ -365,22 +364,6 @@ class MonitorService : Service() {
         } else if (!r.isPlugged) {
             sampler?.cancel()
             sampler = null
-        }
-    }
-
-    /** One silent hint when the measured capacity falls below 80 % of the rated value. */
-    private suspend fun checkCapacityHint() {
-        val s = settings ?: return
-        val design = s.designCapacityMah.takeIf { it > 0 } ?: Capacity.designFromSystem(this) ?: return
-        val recent = app.db.dao().recentCapacitySessions(50)
-        val result = Capacity.estimate(Capacity.basis(recent)) ?: return
-        // Only when the measurement is clearly below 80 %, not when it merely might be.
-        if (result.sessions < 3 || result.mah + result.plusMinusMah >= design * 0.8) return
-        val estimate = result.mah
-        val prefs = getSharedPreferences("hints", MODE_PRIVATE)
-        if (!prefs.getBoolean("capacity_low", false)) {
-            prefs.edit().putBoolean("capacity_low", true).apply()
-            Notifications.showCapacityHint(this, estimate, design)
         }
     }
 

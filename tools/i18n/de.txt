@@ -175,93 +175,90 @@
 174|%s Zyklen
 175|Kapazität im Lauf der Zeit
 176|Aktuelle Messwerte
-177|Hinweise
-178|Akku-Kapazität nur noch %d %%
-179|Der Akku fasst nur noch etwa %1$s von %2$s. Ein Tausch kann sich lohnen.
-180|Ladungen
-181|Tippe auf einen umrandeten Wert, um seine Kurve zu sehen.
-182|Der Ladezähler dieses Handys wird nur aus dem Prozentstand berechnet und kann deshalb keine Alterung zeigen. Die App misst darum selbst den Ladestrom – das ist ungenauer.
-183|voll
-184|App nicht aktiv · %s
-185|Zuverlässigkeit
-186|Erledigt
-187|Zusätzlich für %s:
-188|Allgemein:
-189|Einstellungen öffnen
-190|Diese Seite gibt es auf deinem Handy nicht. Die App-Info ist offen; folge den Schritten oben.
-191|Mehr Hilfe für dein Handy (Link zum Kopieren):
-192|Link kopiert
-193|Für %s-Handys sind weitere Einstellungen nötig.
-194|Ansehen
-195|Erledigt
-196|Autostart für Akku Health Alarm erlauben.
-197|Einstellungen → Apps → Akku Health Alarm → Energiesparen: „Keine Einschränkungen“.
-198|In der Übersicht der letzten Apps die App gedrückt halten und das Schloss antippen.
-199|Telefonmanager → App-Start: Akku Health Alarm auf „Manuell verwalten“ stellen und alle drei Schalter einschalten.
-200|Ältere Geräte: Telefonmanager → „Bereinigen im Sperrzustand“ bzw. „Geschützte Apps“: Akku Health Alarm nicht schließen lassen.
-201|In der Übersicht der letzten Apps die App nach unten ziehen, bis ein Schloss erscheint.
-202|Einstellungen → Akku → Hintergrund-Nutzungslimits → „Nie schlafende Apps“ → Akku Health Alarm hinzufügen.
-203|In der Übersicht der letzten Apps auf das App-Symbol tippen und „Diese App sperren“ wählen.
-204|Einstellungen → Apps → Akku Health Alarm → Akku: Autostart und Hintergrundaktivität erlauben.
-205|„Einfrieren im Hintergrund“ und „Optimierung abnormaler Apps“ ausschalten.
+177|Ladungen
+178|Tippe auf einen umrandeten Wert, um seine Kurve zu sehen.
+179|Der Ladezähler dieses Handys wird nur aus dem Prozentstand berechnet und kann deshalb keine Alterung zeigen. Die App misst darum selbst den Ladestrom – das ist ungenauer.
+180|voll
+181|App nicht aktiv · %s
+182|Zuverlässigkeit
+183|Erledigt
+184|Zusätzlich für %s:
+185|Allgemein:
+186|Einstellungen öffnen
+187|Diese Seite gibt es auf deinem Handy nicht. Die App-Info ist offen; folge den Schritten oben.
+188|Mehr Hilfe für dein Handy (Link zum Kopieren):
+189|Link kopiert
+190|Für %s-Handys sind weitere Einstellungen nötig.
+191|Ansehen
+192|Erledigt
+193|Autostart für Akku Health Alarm erlauben.
+194|Einstellungen → Apps → Akku Health Alarm → Energiesparen: „Keine Einschränkungen“.
+195|In der Übersicht der letzten Apps die App gedrückt halten und das Schloss antippen.
+196|Telefonmanager → App-Start: Akku Health Alarm auf „Manuell verwalten“ stellen und alle drei Schalter einschalten.
+197|Ältere Geräte: Telefonmanager → „Bereinigen im Sperrzustand“ bzw. „Geschützte Apps“: Akku Health Alarm nicht schließen lassen.
+198|In der Übersicht der letzten Apps die App nach unten ziehen, bis ein Schloss erscheint.
+199|Einstellungen → Akku → Hintergrund-Nutzungslimits → „Nie schlafende Apps“ → Akku Health Alarm hinzufügen.
+200|In der Übersicht der letzten Apps auf das App-Symbol tippen und „Diese App sperren“ wählen.
+201|Einstellungen → Apps → Akku Health Alarm → Akku: Autostart und Hintergrundaktivität erlauben.
+202|„Einfrieren im Hintergrund“ und „Optimierung abnormaler Apps“ ausschalten.
+203|In der Übersicht der letzten Apps die App sperren (Schloss).
+204|i Manager → App-Manager → Autostart: Akku Health Alarm einschalten.
+205|Einstellungen → Akku → Hoher Hintergrund-Stromverbrauch: Akku Health Alarm erlauben.
 206|In der Übersicht der letzten Apps die App sperren (Schloss).
-207|i Manager → App-Manager → Autostart: Akku Health Alarm einschalten.
-208|Einstellungen → Akku → Hoher Hintergrund-Stromverbrauch: Akku Health Alarm erlauben.
+207|Einstellungen → Akku → Akku-Optimierung: Akku Health Alarm auf „Nicht optimieren“.
+208|Einstellungen → Akku → Erweiterte Optimierung ausschalten.
 209|In der Übersicht der letzten Apps die App sperren (Schloss).
-210|Einstellungen → Akku → Akku-Optimierung: Akku Health Alarm auf „Nicht optimieren“.
-211|Einstellungen → Akku → Erweiterte Optimierung ausschalten.
-212|In der Übersicht der letzten Apps die App sperren (Schloss).
-213|Falls es auf dem Handy die Motorola-Liste „Background app management“ gibt: dort Akku Health Alarm einschalten. Am schnellsten über die Suche in den Einstellungen.
-214|Wenn möglich, die App in der Übersicht der letzten Apps sperren.
-215|Falls es die Einstellung „Autostart“ gibt: für Akku Health Alarm erlauben.
-216|Wenn möglich, die App in der Übersicht der letzten Apps sperren.
-217|mit Ton
-218|still · Nachtruhe
-219|nur Vibration · Handy stumm
-220|still · Handy stumm
-221|nur Benachrichtigung · Ton und Ansage aus
-222|Ton fehlgeschlagen
-223|Erster Alarm: %1$s
-224|Letzte Wiederholung %1$s: %2$s
-225|Bildschirm an
-226|Bildschirm aus
-227|Benachrichtigungs-Lautstärke %1$d/%2$d
-228|Wecker-Lautstärke %1$d/%2$d
-229|Bitte nicht stören an
-230|Audiofokus verweigert
-231|abgespielt %1$s s
-232|vorzeitig beendet: %1$s von %2$s s
-233|unterbrochen nach %1$s s
-234|Abspielfehler %1$s
-235|Abspielen endete nicht
-236|nichts abgespielt
-237|Sprache
-238|Wie Handy
-239|Design
-240|System
-241|Hell
-242|Dunkel
-243|Alles eingerichtet
-244|Diese Schritte habe ich erledigt
-245|Weniger
-246|Mehr
-247|Standard
-248|Schnellwahl %d
-249|Schnellwahl %d anpassen
-250|Aktuellen Bereich übernehmen
-251|Zurücksetzen
-252|Taste gedrückt halten zum Anpassen
-253|Alarm wiederholen
-254|Einmal
-255|%d s
-256|Im Akkubetrieb bei ausgeschaltetem Bildschirm erlaubt Android das nur etwa alle 9 Minuten.
-257|Nächster Alarm in %s
-258|bis %s
-259|Laufende Ladung
-260|seit %s
-261|bisher etwa %s geladen
-262|Noch %d %% bis zur Kapazitätsmessung. Gemessen wird beim Abstecken.
-263|Genug für eine Messung. Die Kapazität wird beim Abstecken berechnet.
-264|keine Messung: unter 15 %
-265|keine Messung: Aufzeichnung unterbrochen
-266|keine Messung: Werte unplausibel
+210|Falls es auf dem Handy die Motorola-Liste „Background app management“ gibt: dort Akku Health Alarm einschalten. Am schnellsten über die Suche in den Einstellungen.
+211|Wenn möglich, die App in der Übersicht der letzten Apps sperren.
+212|Falls es die Einstellung „Autostart“ gibt: für Akku Health Alarm erlauben.
+213|Wenn möglich, die App in der Übersicht der letzten Apps sperren.
+214|mit Ton
+215|still · Nachtruhe
+216|nur Vibration · Handy stumm
+217|still · Handy stumm
+218|nur Benachrichtigung · Ton und Ansage aus
+219|Ton fehlgeschlagen
+220|Erster Alarm: %1$s
+221|Letzte Wiederholung %1$s: %2$s
+222|Bildschirm an
+223|Bildschirm aus
+224|Benachrichtigungs-Lautstärke %1$d/%2$d
+225|Wecker-Lautstärke %1$d/%2$d
+226|Bitte nicht stören an
+227|Audiofokus verweigert
+228|abgespielt %1$s s
+229|vorzeitig beendet: %1$s von %2$s s
+230|unterbrochen nach %1$s s
+231|Abspielfehler %1$s
+232|Abspielen endete nicht
+233|nichts abgespielt
+234|Sprache
+235|Wie Handy
+236|Design
+237|System
+238|Hell
+239|Dunkel
+240|Alles eingerichtet
+241|Diese Schritte habe ich erledigt
+242|Weniger
+243|Mehr
+244|Standard
+245|Schnellwahl %d
+246|Schnellwahl %d anpassen
+247|Aktuellen Bereich übernehmen
+248|Zurücksetzen
+249|Taste gedrückt halten zum Anpassen
+250|Alarm wiederholen
+251|Einmal
+252|%d s
+253|Im Akkubetrieb bei ausgeschaltetem Bildschirm erlaubt Android das nur etwa alle 9 Minuten.
+254|Nächster Alarm in %s
+255|bis %s
+256|Laufende Ladung
+257|seit %s
+258|bisher etwa %s geladen
+259|Noch %d %% bis zur Kapazitätsmessung. Gemessen wird beim Abstecken.
+260|Genug für eine Messung. Die Kapazität wird beim Abstecken berechnet.
+261|keine Messung: unter 15 %
+262|keine Messung: Aufzeichnung unterbrochen
+263|keine Messung: Werte unplausibel

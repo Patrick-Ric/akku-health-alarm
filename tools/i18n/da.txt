@@ -175,93 +175,90 @@
 174|%s cyklusser
 175|Kapacitet over tid
 176|Aktuelle værdier
-177|Tips
-178|Batterikapacitet kun %d %%
-179|Batteriet rummer kun ca. %1$s af %2$s. En udskiftning kan betale sig.
-180|Opladninger
-181|Tryk på en indrammet værdi for at se dens kurve.
-182|Denne telefon beregner sin ladetæller kun ud fra procenten, så tælleren kan ikke vise slid. Appen måler derfor selv ladestrømmen; det er mindre præcist.
-183|fuldt
-184|Appen ikke aktiv · %s
-185|Pålidelighed
-186|Færdig
-187|Desuden for %s:
-188|Generelt:
-189|Åbn indstillinger
-190|Denne side findes ikke på din telefon. Appinfo er åben; følg trinene ovenfor.
-191|Mere hjælp til din telefon (link til kopiering):
-192|Link kopieret
-193|%s-telefoner skal have nogle flere indstillinger.
-194|Vis
-195|Færdig
-196|Tillad autostart for Akku Health Alarm.
-197|Indstillinger → Apps → Akku Health Alarm → Batterisparer: "Ingen begrænsninger".
-198|Hold appen nede i oversigten over seneste apps, og tryk på låsen.
-199|Telefonadministrator → Appstart: sæt Akku Health Alarm til "Administrer manuelt", og slå alle tre kontakter til.
-200|Ældre telefoner: Telefonadministrator → "Oprydning ved låst skærm" eller "Beskyttede apps": lad ikke Akku Health Alarm blive lukket.
-201|Træk appen ned i oversigten over seneste apps, indtil der vises en lås.
-202|Indstillinger → Batteri → Grænser for baggrundsbrug → "Apps, der aldrig sover" → tilføj Akku Health Alarm.
-203|Tryk på appikonet i oversigten over seneste apps, og vælg "Lås denne app".
-204|Indstillinger → Apps → Akku Health Alarm → Batteri: tillad autostart og baggrundsaktivitet.
-205|Slå "Frys i baggrunden" og "Optimer unormale apps" fra.
+177|Opladninger
+178|Tryk på en indrammet værdi for at se dens kurve.
+179|Denne telefon beregner sin ladetæller kun ud fra procenten, så tælleren kan ikke vise slid. Appen måler derfor selv ladestrømmen; det er mindre præcist.
+180|fuldt
+181|Appen ikke aktiv · %s
+182|Pålidelighed
+183|Færdig
+184|Desuden for %s:
+185|Generelt:
+186|Åbn indstillinger
+187|Denne side findes ikke på din telefon. Appinfo er åben; følg trinene ovenfor.
+188|Mere hjælp til din telefon (link til kopiering):
+189|Link kopieret
+190|%s-telefoner skal have nogle flere indstillinger.
+191|Vis
+192|Færdig
+193|Tillad autostart for Akku Health Alarm.
+194|Indstillinger → Apps → Akku Health Alarm → Batterisparer: "Ingen begrænsninger".
+195|Hold appen nede i oversigten over seneste apps, og tryk på låsen.
+196|Telefonadministrator → Appstart: sæt Akku Health Alarm til "Administrer manuelt", og slå alle tre kontakter til.
+197|Ældre telefoner: Telefonadministrator → "Oprydning ved låst skærm" eller "Beskyttede apps": lad ikke Akku Health Alarm blive lukket.
+198|Træk appen ned i oversigten over seneste apps, indtil der vises en lås.
+199|Indstillinger → Batteri → Grænser for baggrundsbrug → "Apps, der aldrig sover" → tilføj Akku Health Alarm.
+200|Tryk på appikonet i oversigten over seneste apps, og vælg "Lås denne app".
+201|Indstillinger → Apps → Akku Health Alarm → Batteri: tillad autostart og baggrundsaktivitet.
+202|Slå "Frys i baggrunden" og "Optimer unormale apps" fra.
+203|Lås appen i oversigten over seneste apps.
+204|i Manager → Appadministrator → Autostart: slå Akku Health Alarm til.
+205|Indstillinger → Batteri → Højt strømforbrug i baggrunden: tillad Akku Health Alarm.
 206|Lås appen i oversigten over seneste apps.
-207|i Manager → Appadministrator → Autostart: slå Akku Health Alarm til.
-208|Indstillinger → Batteri → Højt strømforbrug i baggrunden: tillad Akku Health Alarm.
+207|Indstillinger → Batteri → Batterioptimering: sæt Akku Health Alarm til "Optimer ikke".
+208|Indstillinger → Batteri → slå avanceret optimering fra.
 209|Lås appen i oversigten over seneste apps.
-210|Indstillinger → Batteri → Batterioptimering: sæt Akku Health Alarm til "Optimer ikke".
-211|Indstillinger → Batteri → slå avanceret optimering fra.
-212|Lås appen i oversigten over seneste apps.
-213|Hvis telefonen har Motorolas liste "Background app management": slå Akku Health Alarm til der. Søgningen i indstillingerne finder den hurtigst.
-214|Lås om muligt appen i oversigten over seneste apps.
-215|Hvis der findes en indstilling "Autostart": tillad den for Akku Health Alarm.
-216|Lås om muligt appen i oversigten over seneste apps.
-217|med lyd
-218|lydløst · nattero
-219|kun vibration · telefonen lydløs
-220|lydløst · telefonen lydløs
-221|kun notifikation · lyd og stemme fra
-222|lyden mislykkedes
-223|Første alarm: %1$s
-224|Seneste gentagelse %1$s: %2$s
-225|skærm tændt
-226|skærm slukket
-227|notifikationslydstyrke %1$d/%2$d
-228|alarmlydstyrke %1$d/%2$d
-229|Forstyr ikke til
-230|lydfokus afvist
-231|afspillet %1$s s
-232|stoppet for tidligt: %1$s af %2$s s
-233|afbrudt efter %1$s s
-234|afspilningsfejl %1$s
-235|afspilningen sluttede ikke
-236|intet afspillet
-237|Sprog
-238|Telefonens sprog
-239|Udseende
-240|System
-241|Lyst
-242|Mørkt
-243|Alt er sat op
-244|Jeg har udført disse trin
-245|Mindre
-246|Mere
-247|Standard
-248|Hurtigvalg %d
-249|Rediger hurtigvalg %d
-250|Brug det aktuelle område
-251|Nulstil
-252|Hold en knap nede for at ændre den
-253|Gentag alarm
-254|Én gang
-255|%d s
-256|På batteri med slukket skærm tillader Android det kun ca. hvert 9. minut.
-257|Næste alarm om %s
-258|til %s
-259|Opladning i gang
-260|siden %s
-261|hidtil ca. %s opladet
-262|%d %% mere til en kapacitetsmåling. Den måles, når du tager stikket ud.
-263|Nok til en måling. Kapaciteten beregnes, når du tager stikket ud.
-264|ingen måling: under 15 %
-265|ingen måling: optagelse afbrudt
-266|ingen måling: usandsynlige værdier
+210|Hvis telefonen har Motorolas liste "Background app management": slå Akku Health Alarm til der. Søgningen i indstillingerne finder den hurtigst.
+211|Lås om muligt appen i oversigten over seneste apps.
+212|Hvis der findes en indstilling "Autostart": tillad den for Akku Health Alarm.
+213|Lås om muligt appen i oversigten over seneste apps.
+214|med lyd
+215|lydløst · nattero
+216|kun vibration · telefonen lydløs
+217|lydløst · telefonen lydløs
+218|kun notifikation · lyd og stemme fra
+219|lyden mislykkedes
+220|Første alarm: %1$s
+221|Seneste gentagelse %1$s: %2$s
+222|skærm tændt
+223|skærm slukket
+224|notifikationslydstyrke %1$d/%2$d
+225|alarmlydstyrke %1$d/%2$d
+226|Forstyr ikke til
+227|lydfokus afvist
+228|afspillet %1$s s
+229|stoppet for tidligt: %1$s af %2$s s
+230|afbrudt efter %1$s s
+231|afspilningsfejl %1$s
+232|afspilningen sluttede ikke
+233|intet afspillet
+234|Sprog
+235|Telefonens sprog
+236|Udseende
+237|System
+238|Lyst
+239|Mørkt
+240|Alt er sat op
+241|Jeg har udført disse trin
+242|Mindre
+243|Mere
+244|Standard
+245|Hurtigvalg %d
+246|Rediger hurtigvalg %d
+247|Brug det aktuelle område
+248|Nulstil
+249|Hold en knap nede for at ændre den
+250|Gentag alarm
+251|Én gang
+252|%d s
+253|På batteri med slukket skærm tillader Android det kun ca. hvert 9. minut.
+254|Næste alarm om %s
+255|til %s
+256|Opladning i gang
+257|siden %s
+258|hidtil ca. %s opladet
+259|%d %% mere til en kapacitetsmåling. Den måles, når du tager stikket ud.
+260|Nok til en måling. Kapaciteten beregnes, når du tager stikket ud.
+261|ingen måling: under 15 %
+262|ingen måling: optagelse afbrudt
+263|ingen måling: usandsynlige værdier

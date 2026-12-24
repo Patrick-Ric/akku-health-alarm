@@ -175,93 +175,90 @@
 174|%s jaksoa
 175|Kapasiteetti ajan mittaan
 176|Nykyiset arvot
-177|Vinkit
-178|Akun kapasiteetti vain %d %%
-179|Akkuun mahtuu enää noin %1$s / %2$s. Vaihto voi kannattaa.
-180|Lataukset
-181|Napauta kehystettyä arvoa nähdäksesi sen käyrän.
-182|Tämä puhelin laskee varauslaskurinsa vain prosenttiluvusta, joten laskuri ei voi näyttää kulumista. Siksi sovellus mittaa latausvirran itse; se on epätarkempaa.
-183|täynnä
-184|Sovellus ei aktiivinen · %s
-185|Luotettavuus
-186|Valmis
-187|Lisäksi laitteelle %s:
-188|Yleisesti:
-189|Avaa asetukset
-190|Tätä sivua ei ole puhelimessasi. Sovelluksen tiedot ovat auki; seuraa yllä olevia vaiheita.
-191|Lisää apua puhelimellesi (kopioitava linkki):
-192|Linkki kopioitu
-193|%s-puhelimet tarvitsevat muutaman lisäasetuksen.
-194|Näytä
-195|Valmis
-196|Salli automaattinen käynnistys sovellukselle Akku Health Alarm.
-197|Asetukset → Sovellukset → Akku Health Alarm → Virransäästö: ”Ei rajoituksia”.
-198|Pidä sovellusta painettuna viimeisimpien sovellusten näkymässä ja napauta lukkoa.
-199|Puhelimen hallinta → Sovellusten käynnistys: aseta Akku Health Alarm tilaan ”Hallitse manuaalisesti” ja ota kaikki kolme kytkintä käyttöön.
-200|Vanhemmat puhelimet: Puhelimen hallinta → ”Siivous lukitusnäytöllä” tai ”Suojatut sovellukset”: älä anna sulkea Akku Health Alarmia.
-201|Vedä sovellusta alas viimeisimpien sovellusten näkymässä, kunnes lukko tulee näkyviin.
-202|Asetukset → Akku → Taustakäytön rajoitukset → ”Ei koskaan nukkuvat sovellukset” → lisää Akku Health Alarm.
-203|Napauta sovelluksen kuvaketta viimeisimpien sovellusten näkymässä ja valitse ”Lukitse tämä sovellus”.
-204|Asetukset → Sovellukset → Akku Health Alarm → Akku: salli automaattinen käynnistys ja taustatoiminta.
-205|Poista käytöstä ”Jäädytä taustalla” ja ”Optimoi poikkeavat sovellukset”.
+177|Lataukset
+178|Napauta kehystettyä arvoa nähdäksesi sen käyrän.
+179|Tämä puhelin laskee varauslaskurinsa vain prosenttiluvusta, joten laskuri ei voi näyttää kulumista. Siksi sovellus mittaa latausvirran itse; se on epätarkempaa.
+180|täynnä
+181|Sovellus ei aktiivinen · %s
+182|Luotettavuus
+183|Valmis
+184|Lisäksi laitteelle %s:
+185|Yleisesti:
+186|Avaa asetukset
+187|Tätä sivua ei ole puhelimessasi. Sovelluksen tiedot ovat auki; seuraa yllä olevia vaiheita.
+188|Lisää apua puhelimellesi (kopioitava linkki):
+189|Linkki kopioitu
+190|%s-puhelimet tarvitsevat muutaman lisäasetuksen.
+191|Näytä
+192|Valmis
+193|Salli automaattinen käynnistys sovellukselle Akku Health Alarm.
+194|Asetukset → Sovellukset → Akku Health Alarm → Virransäästö: ”Ei rajoituksia”.
+195|Pidä sovellusta painettuna viimeisimpien sovellusten näkymässä ja napauta lukkoa.
+196|Puhelimen hallinta → Sovellusten käynnistys: aseta Akku Health Alarm tilaan ”Hallitse manuaalisesti” ja ota kaikki kolme kytkintä käyttöön.
+197|Vanhemmat puhelimet: Puhelimen hallinta → ”Siivous lukitusnäytöllä” tai ”Suojatut sovellukset”: älä anna sulkea Akku Health Alarmia.
+198|Vedä sovellusta alas viimeisimpien sovellusten näkymässä, kunnes lukko tulee näkyviin.
+199|Asetukset → Akku → Taustakäytön rajoitukset → ”Ei koskaan nukkuvat sovellukset” → lisää Akku Health Alarm.
+200|Napauta sovelluksen kuvaketta viimeisimpien sovellusten näkymässä ja valitse ”Lukitse tämä sovellus”.
+201|Asetukset → Sovellukset → Akku Health Alarm → Akku: salli automaattinen käynnistys ja taustatoiminta.
+202|Poista käytöstä ”Jäädytä taustalla” ja ”Optimoi poikkeavat sovellukset”.
+203|Lukitse sovellus viimeisimpien sovellusten näkymässä.
+204|i Manager → Sovellusten hallinta → Automaattinen käynnistys: ota Akku Health Alarm käyttöön.
+205|Asetukset → Akku → Suuri virrankulutus taustalla: salli Akku Health Alarm.
 206|Lukitse sovellus viimeisimpien sovellusten näkymässä.
-207|i Manager → Sovellusten hallinta → Automaattinen käynnistys: ota Akku Health Alarm käyttöön.
-208|Asetukset → Akku → Suuri virrankulutus taustalla: salli Akku Health Alarm.
+207|Asetukset → Akku → Akun optimointi: aseta Akku Health Alarm tilaan ”Älä optimoi”.
+208|Asetukset → Akku → poista edistynyt optimointi käytöstä.
 209|Lukitse sovellus viimeisimpien sovellusten näkymässä.
-210|Asetukset → Akku → Akun optimointi: aseta Akku Health Alarm tilaan ”Älä optimoi”.
-211|Asetukset → Akku → poista edistynyt optimointi käytöstä.
-212|Lukitse sovellus viimeisimpien sovellusten näkymässä.
-213|Jos puhelimessa on Motorolan luettelo ”Background app management”: kytke Akku Health Alarm siellä päälle. Asetusten haku löytää sen nopeimmin.
-214|Lukitse sovellus mahdollisuuksien mukaan viimeisimpien sovellusten näkymässä.
-215|Jos asetus ”Automaattinen käynnistys” on olemassa: salli se Akku Health Alarmille.
-216|Lukitse sovellus mahdollisuuksien mukaan viimeisimpien sovellusten näkymässä.
-217|äänellä
-218|äänetön · yörauha
-219|vain värinä · puhelin äänettömällä
-220|äänetön · puhelin äänettömällä
-221|vain ilmoitus · ääni ja puhe pois
-222|ääni epäonnistui
-223|Ensimmäinen hälytys: %1$s
-224|Viimeisin toisto %1$s: %2$s
-225|näyttö päällä
-226|näyttö pois
-227|ilmoitusten äänenvoimakkuus %1$d/%2$d
-228|hälytyksen äänenvoimakkuus %1$d/%2$d
-229|Älä häiritse päällä
-230|äänifokus evätty
-231|toistettu %1$s s
-232|loppui liian aikaisin: %1$s / %2$s s
-233|keskeytyi %1$s s jälkeen
-234|toistovirhe %1$s
-235|toisto ei päättynyt
-236|mitään ei toistettu
-237|Kieli
-238|Puhelimen kieli
-239|Ulkoasu
-240|Järjestelmä
-241|Vaalea
-242|Tumma
-243|Kaikki asetettu
-244|Olen tehnyt nämä vaiheet
-245|Vähemmän
-246|Enemmän
-247|Vakio
-248|Pikavalinta %d
-249|Muokkaa pikavalintaa %d
-250|Käytä nykyistä aluetta
-251|Palauta
-252|Muokkaa pitämällä painiketta painettuna
-253|Toista hälytys
-254|Kerran
-255|%d s
-256|Akulla näytön ollessa pois Android sallii tämän vain noin 9 minuutin välein.
-257|Seuraava hälytys %s kuluttua
-258|klo %s asti
-259|Lataus käynnissä
-260|klo %s alkaen
-261|tähän mennessä noin %s ladattu
-262|Vielä %d %% kapasiteetin mittaukseen. Se mitataan irrotettaessa.
-263|Riittää mittaukseen. Kapasiteetti lasketaan irrotettaessa.
-264|ei mittausta: alle 15 %
-265|ei mittausta: tallennus keskeytyi
-266|ei mittausta: epäuskottavat arvot
+210|Jos puhelimessa on Motorolan luettelo ”Background app management”: kytke Akku Health Alarm siellä päälle. Asetusten haku löytää sen nopeimmin.
+211|Lukitse sovellus mahdollisuuksien mukaan viimeisimpien sovellusten näkymässä.
+212|Jos asetus ”Automaattinen käynnistys” on olemassa: salli se Akku Health Alarmille.
+213|Lukitse sovellus mahdollisuuksien mukaan viimeisimpien sovellusten näkymässä.
+214|äänellä
+215|äänetön · yörauha
+216|vain värinä · puhelin äänettömällä
+217|äänetön · puhelin äänettömällä
+218|vain ilmoitus · ääni ja puhe pois
+219|ääni epäonnistui
+220|Ensimmäinen hälytys: %1$s
+221|Viimeisin toisto %1$s: %2$s
+222|näyttö päällä
+223|näyttö pois
+224|ilmoitusten äänenvoimakkuus %1$d/%2$d
+225|hälytyksen äänenvoimakkuus %1$d/%2$d
+226|Älä häiritse päällä
+227|äänifokus evätty
+228|toistettu %1$s s
+229|loppui liian aikaisin: %1$s / %2$s s
+230|keskeytyi %1$s s jälkeen
+231|toistovirhe %1$s
+232|toisto ei päättynyt
+233|mitään ei toistettu
+234|Kieli
+235|Puhelimen kieli
+236|Ulkoasu
+237|Järjestelmä
+238|Vaalea
+239|Tumma
+240|Kaikki asetettu
+241|Olen tehnyt nämä vaiheet
+242|Vähemmän
+243|Enemmän
+244|Vakio
+245|Pikavalinta %d
+246|Muokkaa pikavalintaa %d
+247|Käytä nykyistä aluetta
+248|Palauta
+249|Muokkaa pitämällä painiketta painettuna
+250|Toista hälytys
+251|Kerran
+252|%d s
+253|Akulla näytön ollessa pois Android sallii tämän vain noin 9 minuutin välein.
+254|Seuraava hälytys %s kuluttua
+255|klo %s asti
+256|Lataus käynnissä
+257|klo %s alkaen
+258|tähän mennessä noin %s ladattu
+259|Vielä %d %% kapasiteetin mittaukseen. Se mitataan irrotettaessa.
+260|Riittää mittaukseen. Kapasiteetti lasketaan irrotettaessa.
+261|ei mittausta: alle 15 %
+262|ei mittausta: tallennus keskeytyi
+263|ei mittausta: epäuskottavat arvot

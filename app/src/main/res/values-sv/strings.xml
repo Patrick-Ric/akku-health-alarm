@@ -181,9 +181,6 @@
     <string name="session_cycles">%s cykler</string>
     <string name="capacity_trend">Kapacitet över tid</string>
     <string name="measures_title">Aktuella värden</string>
-    <string name="channel_hints">Tips</string>
-    <string name="hint_capacity_title">Batterikapaciteten bara %d %%</string>
-    <string name="hint_capacity_text">Batteriet rymmer bara cirka %1$s av %2$s. Ett byte kan vara värt det.</string>
     <string name="sessions_count">Laddningar</string>
     <string name="measures_hint">Tryck på ett inramat värde för att se dess kurva.</string>
     <string name="health_counter_from_level">Den här telefonen räknar ut sin laddningsräknare bara från procenten, så räknaren kan inte visa slitage. Appen mäter därför laddströmmen själv; det är mindre exakt.</string>

@@ -181,9 +181,6 @@
     <string name="session_cycles">%s döngü</string>
     <string name="capacity_trend">Zaman içinde kapasite</string>
     <string name="measures_title">Güncel değerler</string>
-    <string name="channel_hints">İpuçları</string>
-    <string name="hint_capacity_title">Pil kapasitesi yalnızca %%%d</string>
-    <string name="hint_capacity_text">Pil artık yalnızca yaklaşık %1$s / %2$s tutuyor. Değiştirmek değebilir.</string>
     <string name="sessions_count">Şarjlar</string>
     <string name="measures_hint">Eğrisini görmek için çerçeveli bir değere dokun.</string>
     <string name="health_counter_from_level">Bu telefon şarj sayacını yalnızca yüzdeden hesaplıyor, bu yüzden sayaç yıpranmayı gösteremez. Uygulama bu nedenle şarj akımını kendisi ölçer; bu daha az kesindir.</string>

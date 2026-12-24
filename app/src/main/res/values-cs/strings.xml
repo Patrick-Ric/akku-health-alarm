@@ -185,9 +185,6 @@
     <string name="session_cycles">%s cyklů</string>
     <string name="capacity_trend">Kapacita v čase</string>
     <string name="measures_title">Aktuální hodnoty</string>
-    <string name="channel_hints">Tipy</string>
-    <string name="hint_capacity_title">Kapacita baterie jen %d %%</string>
-    <string name="hint_capacity_text">Baterie pojme už jen asi %1$s z %2$s. Výměna se může vyplatit.</string>
     <string name="sessions_count">Nabíjení</string>
     <string name="measures_hint">Klepni na orámovanou hodnotu a uvidíš její křivku.</string>
     <string name="health_counter_from_level">Tento telefon počítá čítač nabití jen z procent, takže čítač nemůže ukázat opotřebení. Aplikace proto sama měří nabíjecí proud; to je méně přesné.</string>

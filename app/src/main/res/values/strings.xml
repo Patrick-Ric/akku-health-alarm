@@ -196,9 +196,6 @@
     <string name="session_cycles">%s cycles</string>
     <string name="capacity_trend">Capacity over time</string>
     <string name="measures_title">Current values</string>
-    <string name="channel_hints">Hints</string>
-    <string name="hint_capacity_title">Battery capacity only %d %%</string>
-    <string name="hint_capacity_text">The battery holds only about %1$s of %2$s. A replacement may be worth it.</string>
     <string name="sessions_count">Charges</string>
     <string name="measures_hint">Tap a framed value to see its curve.</string>
     <string name="health_counter_from_level">This phone calculates its charge counter only from the percentage, so the counter cannot show wear. The app therefore measures the charging current itself; this is less exact.</string>

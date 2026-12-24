@@ -181,9 +181,6 @@
     <string name="session_cycles">%s ciklus</string>
     <string name="capacity_trend">Kapacitás az idő múlásával</string>
     <string name="measures_title">Aktuális értékek</string>
-    <string name="channel_hints">Tippek</string>
-    <string name="hint_capacity_title">Az akku kapacitása már csak %d %%</string>
-    <string name="hint_capacity_text">Az akku már csak kb. %1$s-t tárol a(z) %2$s-ből. A csere megérheti.</string>
     <string name="sessions_count">Töltések</string>
     <string name="measures_hint">Koppints egy keretes értékre a görbéjéhez.</string>
     <string name="health_counter_from_level">Ez a telefon a töltésszámlálót csak a százalékból számolja, ezért az nem mutatja a kopást. Az alkalmazás ezért maga méri a töltőáramot; ez kevésbé pontos.</string>

@@ -177,93 +177,90 @@
 174|%s cicluri
 175|Capacitatea în timp
 176|Valori actuale
-177|Sfaturi
-178|Capacitatea bateriei doar %d %%
-179|Bateria mai stochează doar aproximativ %1$s din %2$s. O înlocuire ar putea merita.
-180|Încărcări
-181|Atinge o valoare încadrată pentru a vedea curba ei.
-182|Acest telefon calculează contorul de încărcare doar din procent, deci contorul nu poate arăta uzura. De aceea aplicația măsoară singură curentul de încărcare; este mai puțin precis.
-183|plină
-184|Aplicația nu a fost activă · %s
-185|Fiabilitate
-186|Gata
-187|În plus pentru %s:
-188|În general:
-189|Deschide setările
-190|Această pagină nu există pe telefonul tău. Informațiile aplicației sunt deschise; urmează pașii de mai sus.
-191|Mai mult ajutor pentru telefonul tău (link de copiat):
-192|Link copiat
-193|Telefoanele %s au nevoie de câteva setări în plus.
-194|Arată
-195|Gata
-196|Permite pornirea automată pentru Akku Health Alarm.
-197|Setări → Aplicații → Akku Health Alarm → Economisire baterie: „Fără restricții”.
-198|În vizualizarea aplicațiilor recente, ține apăsat pe aplicație și atinge lacătul.
-199|Manager telefon → Lansare aplicații: setează Akku Health Alarm pe „Gestionare manuală” și activează toate cele trei comutatoare.
-200|Telefoane mai vechi: Manager telefon → „Curățare la ecran blocat” sau „Aplicații protejate”: nu lăsa Akku Health Alarm să fie închisă.
-201|În vizualizarea aplicațiilor recente, trage aplicația în jos până apare un lacăt.
-202|Setări → Baterie → Limite de utilizare în fundal → „Aplicații care nu intră niciodată în repaus” → adaugă Akku Health Alarm.
-203|În vizualizarea aplicațiilor recente, atinge pictograma aplicației și alege „Blochează aplicația”.
-204|Setări → Aplicații → Akku Health Alarm → Baterie: permite pornirea automată și activitatea în fundal.
-205|Dezactivează „Înghețare în fundal” și „Optimizare aplicații anormale”.
+177|Încărcări
+178|Atinge o valoare încadrată pentru a vedea curba ei.
+179|Acest telefon calculează contorul de încărcare doar din procent, deci contorul nu poate arăta uzura. De aceea aplicația măsoară singură curentul de încărcare; este mai puțin precis.
+180|plină
+181|Aplicația nu a fost activă · %s
+182|Fiabilitate
+183|Gata
+184|În plus pentru %s:
+185|În general:
+186|Deschide setările
+187|Această pagină nu există pe telefonul tău. Informațiile aplicației sunt deschise; urmează pașii de mai sus.
+188|Mai mult ajutor pentru telefonul tău (link de copiat):
+189|Link copiat
+190|Telefoanele %s au nevoie de câteva setări în plus.
+191|Arată
+192|Gata
+193|Permite pornirea automată pentru Akku Health Alarm.
+194|Setări → Aplicații → Akku Health Alarm → Economisire baterie: „Fără restricții”.
+195|În vizualizarea aplicațiilor recente, ține apăsat pe aplicație și atinge lacătul.
+196|Manager telefon → Lansare aplicații: setează Akku Health Alarm pe „Gestionare manuală” și activează toate cele trei comutatoare.
+197|Telefoane mai vechi: Manager telefon → „Curățare la ecran blocat” sau „Aplicații protejate”: nu lăsa Akku Health Alarm să fie închisă.
+198|În vizualizarea aplicațiilor recente, trage aplicația în jos până apare un lacăt.
+199|Setări → Baterie → Limite de utilizare în fundal → „Aplicații care nu intră niciodată în repaus” → adaugă Akku Health Alarm.
+200|În vizualizarea aplicațiilor recente, atinge pictograma aplicației și alege „Blochează aplicația”.
+201|Setări → Aplicații → Akku Health Alarm → Baterie: permite pornirea automată și activitatea în fundal.
+202|Dezactivează „Înghețare în fundal” și „Optimizare aplicații anormale”.
+203|Blochează aplicația în vizualizarea aplicațiilor recente.
+204|i Manager → Manager aplicații → Pornire automată: activează Akku Health Alarm.
+205|Setări → Baterie → Consum mare în fundal: permite Akku Health Alarm.
 206|Blochează aplicația în vizualizarea aplicațiilor recente.
-207|i Manager → Manager aplicații → Pornire automată: activează Akku Health Alarm.
-208|Setări → Baterie → Consum mare în fundal: permite Akku Health Alarm.
+207|Setări → Baterie → Optimizarea bateriei: setează Akku Health Alarm pe „Nu optimiza”.
+208|Setări → Baterie → dezactivează optimizarea avansată.
 209|Blochează aplicația în vizualizarea aplicațiilor recente.
-210|Setări → Baterie → Optimizarea bateriei: setează Akku Health Alarm pe „Nu optimiza”.
-211|Setări → Baterie → dezactivează optimizarea avansată.
-212|Blochează aplicația în vizualizarea aplicațiilor recente.
-213|Dacă telefonul are lista Motorola „Background app management”: activează acolo Akku Health Alarm. Căutarea din setări o găsește cel mai repede.
-214|Dacă se poate, blochează aplicația în vizualizarea aplicațiilor recente.
-215|Dacă există setarea „Pornire automată”: permite-o pentru Akku Health Alarm.
-216|Dacă se poate, blochează aplicația în vizualizarea aplicațiilor recente.
-217|cu sunet
-218|silențios · liniște de noapte
-219|doar vibrații · telefon pe silențios
-220|silențios · telefon pe silențios
-221|doar notificare · sunet și voce oprite
-222|sunetul a eșuat
-223|Prima alarmă: %1$s
-224|Ultima repetare %1$s: %2$s
-225|ecran pornit
-226|ecran oprit
-227|volum notificări %1$d/%2$d
-228|volum alarmă %1$d/%2$d
-229|Nu deranja activat
-230|focus audio refuzat
-231|redat %1$s s
-232|oprit prea devreme: %1$s din %2$s s
-233|întrerupt după %1$s s
-234|eroare de redare %1$s
-235|redarea nu s-a terminat
-236|nu s-a redat nimic
-237|Limbă
-238|Limba telefonului
-239|Aspect
-240|Sistem
-241|Luminos
-242|Întunecat
-243|Totul este configurat
-244|Am făcut acești pași
-245|Mai puțin
-246|Mai mult
-247|Standard
-248|Alegere rapidă %d
-249|Modifică alegerea rapidă %d
-250|Preia intervalul actual
-251|Resetează
-252|Ține apăsat un buton pentru a-l modifica
-253|Repetă alarma
-254|O dată
-255|%d s
-256|Pe baterie, cu ecranul stins, Android permite asta doar cam la 9 minute.
-257|Următoarea alarmă în %s
-258|până la %s
-259|Încărcare în curs
-260|de la %s
-261|circa %s încărcați până acum
-262|Încă %d %% până la măsurarea capacității. Se măsoară la deconectare.
-263|Suficient pentru o măsurare. Capacitatea se calculează la deconectare.
-264|fără măsurare: sub 15 %
-265|fără măsurare: înregistrare întreruptă
-266|fără măsurare: valori neplauzibile
+210|Dacă telefonul are lista Motorola „Background app management”: activează acolo Akku Health Alarm. Căutarea din setări o găsește cel mai repede.
+211|Dacă se poate, blochează aplicația în vizualizarea aplicațiilor recente.
+212|Dacă există setarea „Pornire automată”: permite-o pentru Akku Health Alarm.
+213|Dacă se poate, blochează aplicația în vizualizarea aplicațiilor recente.
+214|cu sunet
+215|silențios · liniște de noapte
+216|doar vibrații · telefon pe silențios
+217|silențios · telefon pe silențios
+218|doar notificare · sunet și voce oprite
+219|sunetul a eșuat
+220|Prima alarmă: %1$s
+221|Ultima repetare %1$s: %2$s
+222|ecran pornit
+223|ecran oprit
+224|volum notificări %1$d/%2$d
+225|volum alarmă %1$d/%2$d
+226|Nu deranja activat
+227|focus audio refuzat
+228|redat %1$s s
+229|oprit prea devreme: %1$s din %2$s s
+230|întrerupt după %1$s s
+231|eroare de redare %1$s
+232|redarea nu s-a terminat
+233|nu s-a redat nimic
+234|Limbă
+235|Limba telefonului
+236|Aspect
+237|Sistem
+238|Luminos
+239|Întunecat
+240|Totul este configurat
+241|Am făcut acești pași
+242|Mai puțin
+243|Mai mult
+244|Standard
+245|Alegere rapidă %d
+246|Modifică alegerea rapidă %d
+247|Preia intervalul actual
+248|Resetează
+249|Ține apăsat un buton pentru a-l modifica
+250|Repetă alarma
+251|O dată
+252|%d s
+253|Pe baterie, cu ecranul stins, Android permite asta doar cam la 9 minute.
+254|Următoarea alarmă în %s
+255|până la %s
+256|Încărcare în curs
+257|de la %s
+258|circa %s încărcați până acum
+259|Încă %d %% până la măsurarea capacității. Se măsoară la deconectare.
+260|Suficient pentru o măsurare. Capacitatea se calculează la deconectare.
+261|fără măsurare: sub 15 %
+262|fără măsurare: înregistrare întreruptă
+263|fără măsurare: valori neplauzibile

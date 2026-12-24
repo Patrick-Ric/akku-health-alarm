@@ -179,93 +179,90 @@
 174|%s cykli
 175|Pojemność w czasie
 176|Bieżące wartości
-177|Wskazówki
-178|Pojemność baterii tylko %d %%
-179|Bateria mieści już tylko około %1$s z %2$s. Wymiana może się opłacić.
-180|Ładowania
-181|Stuknij wartość w ramce, aby zobaczyć jej krzywą.
-182|Ten telefon oblicza licznik ładunku tylko z procentu, więc licznik nie pokaże zużycia. Dlatego aplikacja sama mierzy prąd ładowania; jest to mniej dokładne.
-183|pełna
-184|Aplikacja nieaktywna · %s
-185|Niezawodność
-186|Gotowe
-187|Dodatkowo dla %s:
-188|Ogólnie:
-189|Otwórz ustawienia
-190|Ta strona nie istnieje w Twoim telefonie. Otwarto informacje o aplikacji; wykonaj powyższe kroki.
-191|Więcej pomocy dla Twojego telefonu (link do skopiowania):
-192|Link skopiowany
-193|Telefony %s wymagają kilku dodatkowych ustawień.
-194|Pokaż
-195|Gotowe
-196|Zezwól na autostart dla Akku Health Alarm.
-197|Ustawienia → Aplikacje → Akku Health Alarm → Oszczędzanie baterii: „Bez ograniczeń”.
-198|W widoku ostatnich aplikacji przytrzymaj aplikację i stuknij kłódkę.
-199|Menedżer telefonu → Uruchamianie aplikacji: ustaw Akku Health Alarm na „Zarządzaj ręcznie” i włącz wszystkie trzy przełączniki.
-200|Starsze telefony: Menedżer telefonu → „Czyszczenie przy zablokowanym ekranie” lub „Chronione aplikacje”: nie pozwól zamykać Akku Health Alarm.
-201|W widoku ostatnich aplikacji przeciągnij aplikację w dół, aż pojawi się kłódka.
-202|Ustawienia → Bateria → Limity użycia w tle → „Aplikacje, które nigdy nie usypiają” → dodaj Akku Health Alarm.
-203|W widoku ostatnich aplikacji stuknij ikonę aplikacji i wybierz „Zablokuj tę aplikację”.
-204|Ustawienia → Aplikacje → Akku Health Alarm → Bateria: zezwól na autostart i działanie w tle.
-205|Wyłącz „Zamrażanie w tle” i „Optymalizację nietypowych aplikacji”.
+177|Ładowania
+178|Stuknij wartość w ramce, aby zobaczyć jej krzywą.
+179|Ten telefon oblicza licznik ładunku tylko z procentu, więc licznik nie pokaże zużycia. Dlatego aplikacja sama mierzy prąd ładowania; jest to mniej dokładne.
+180|pełna
+181|Aplikacja nieaktywna · %s
+182|Niezawodność
+183|Gotowe
+184|Dodatkowo dla %s:
+185|Ogólnie:
+186|Otwórz ustawienia
+187|Ta strona nie istnieje w Twoim telefonie. Otwarto informacje o aplikacji; wykonaj powyższe kroki.
+188|Więcej pomocy dla Twojego telefonu (link do skopiowania):
+189|Link skopiowany
+190|Telefony %s wymagają kilku dodatkowych ustawień.
+191|Pokaż
+192|Gotowe
+193|Zezwól na autostart dla Akku Health Alarm.
+194|Ustawienia → Aplikacje → Akku Health Alarm → Oszczędzanie baterii: „Bez ograniczeń”.
+195|W widoku ostatnich aplikacji przytrzymaj aplikację i stuknij kłódkę.
+196|Menedżer telefonu → Uruchamianie aplikacji: ustaw Akku Health Alarm na „Zarządzaj ręcznie” i włącz wszystkie trzy przełączniki.
+197|Starsze telefony: Menedżer telefonu → „Czyszczenie przy zablokowanym ekranie” lub „Chronione aplikacje”: nie pozwól zamykać Akku Health Alarm.
+198|W widoku ostatnich aplikacji przeciągnij aplikację w dół, aż pojawi się kłódka.
+199|Ustawienia → Bateria → Limity użycia w tle → „Aplikacje, które nigdy nie usypiają” → dodaj Akku Health Alarm.
+200|W widoku ostatnich aplikacji stuknij ikonę aplikacji i wybierz „Zablokuj tę aplikację”.
+201|Ustawienia → Aplikacje → Akku Health Alarm → Bateria: zezwól na autostart i działanie w tle.
+202|Wyłącz „Zamrażanie w tle” i „Optymalizację nietypowych aplikacji”.
+203|Zablokuj aplikację w widoku ostatnich aplikacji.
+204|i Manager → Menedżer aplikacji → Autostart: włącz Akku Health Alarm.
+205|Ustawienia → Bateria → Wysokie zużycie energii w tle: zezwól na Akku Health Alarm.
 206|Zablokuj aplikację w widoku ostatnich aplikacji.
-207|i Manager → Menedżer aplikacji → Autostart: włącz Akku Health Alarm.
-208|Ustawienia → Bateria → Wysokie zużycie energii w tle: zezwól na Akku Health Alarm.
+207|Ustawienia → Bateria → Optymalizacja baterii: ustaw Akku Health Alarm na „Nie optymalizuj”.
+208|Ustawienia → Bateria → wyłącz zaawansowaną optymalizację.
 209|Zablokuj aplikację w widoku ostatnich aplikacji.
-210|Ustawienia → Bateria → Optymalizacja baterii: ustaw Akku Health Alarm na „Nie optymalizuj”.
-211|Ustawienia → Bateria → wyłącz zaawansowaną optymalizację.
-212|Zablokuj aplikację w widoku ostatnich aplikacji.
-213|Jeśli telefon ma listę Motoroli „Background app management”: włącz tam Akku Health Alarm. Najszybciej znajdzie ją wyszukiwarka w ustawieniach.
-214|Jeśli to możliwe, zablokuj aplikację w widoku ostatnich aplikacji.
-215|Jeśli jest ustawienie „Autostart”: zezwól na nie dla Akku Health Alarm.
-216|Jeśli to możliwe, zablokuj aplikację w widoku ostatnich aplikacji.
-217|z dźwiękiem
-218|cicho · cisza nocna
-219|tylko wibracje · telefon wyciszony
-220|cicho · telefon wyciszony
-221|tylko powiadomienie · dźwięk i głos wył.
-222|dźwięk nie zadziałał
-223|Pierwszy alarm: %1$s
-224|Ostatnie powtórzenie %1$s: %2$s
-225|ekran włączony
-226|ekran wyłączony
-227|głośność powiadomień %1$d/%2$d
-228|głośność alarmu %1$d/%2$d
-229|Nie przeszkadzać włączone
-230|odmowa fokusu audio
-231|odtworzono %1$s s
-232|zatrzymano wcześniej: %1$s z %2$s s
-233|przerwano po %1$s s
-234|błąd odtwarzania %1$s
-235|odtwarzanie się nie zakończyło
-236|nic nie odtworzono
-237|Język
-238|Język telefonu
-239|Wygląd
-240|Systemowy
-241|Jasny
-242|Ciemny
-243|Wszystko ustawione
-244|Wykonałem te kroki
-245|Mniej
-246|Więcej
-247|Standard
-248|Szybki wybór %d
-249|Zmień szybki wybór %d
-250|Użyj bieżącego zakresu
-251|Przywróć
-252|Przytrzymaj przycisk, aby go zmienić
-253|Powtarzaj alarm
-254|Raz
-255|%d s
-256|Na baterii przy wyłączonym ekranie Android pozwala na to tylko co ok. 9 minut.
-257|Następny alarm za %s
-258|do %s
-259|Trwa ładowanie
-260|od %s
-261|dotąd naładowano ok. %s
-262|Jeszcze %d %% do pomiaru pojemności. Pomiar następuje po odłączeniu.
-263|Wystarczy do pomiaru. Pojemność zostanie obliczona po odłączeniu.
-264|brak pomiaru: poniżej 15 %
-265|brak pomiaru: zapis przerwany
-266|brak pomiaru: nieprawdopodobne wartości
+210|Jeśli telefon ma listę Motoroli „Background app management”: włącz tam Akku Health Alarm. Najszybciej znajdzie ją wyszukiwarka w ustawieniach.
+211|Jeśli to możliwe, zablokuj aplikację w widoku ostatnich aplikacji.
+212|Jeśli jest ustawienie „Autostart”: zezwól na nie dla Akku Health Alarm.
+213|Jeśli to możliwe, zablokuj aplikację w widoku ostatnich aplikacji.
+214|z dźwiękiem
+215|cicho · cisza nocna
+216|tylko wibracje · telefon wyciszony
+217|cicho · telefon wyciszony
+218|tylko powiadomienie · dźwięk i głos wył.
+219|dźwięk nie zadziałał
+220|Pierwszy alarm: %1$s
+221|Ostatnie powtórzenie %1$s: %2$s
+222|ekran włączony
+223|ekran wyłączony
+224|głośność powiadomień %1$d/%2$d
+225|głośność alarmu %1$d/%2$d
+226|Nie przeszkadzać włączone
+227|odmowa fokusu audio
+228|odtworzono %1$s s
+229|zatrzymano wcześniej: %1$s z %2$s s
+230|przerwano po %1$s s
+231|błąd odtwarzania %1$s
+232|odtwarzanie się nie zakończyło
+233|nic nie odtworzono
+234|Język
+235|Język telefonu
+236|Wygląd
+237|Systemowy
+238|Jasny
+239|Ciemny
+240|Wszystko ustawione
+241|Wykonałem te kroki
+242|Mniej
+243|Więcej
+244|Standard
+245|Szybki wybór %d
+246|Zmień szybki wybór %d
+247|Użyj bieżącego zakresu
+248|Przywróć
+249|Przytrzymaj przycisk, aby go zmienić
+250|Powtarzaj alarm
+251|Raz
+252|%d s
+253|Na baterii przy wyłączonym ekranie Android pozwala na to tylko co ok. 9 minut.
+254|Następny alarm za %s
+255|do %s
+256|Trwa ładowanie
+257|od %s
+258|dotąd naładowano ok. %s
+259|Jeszcze %d %% do pomiaru pojemności. Pomiar następuje po odłączeniu.
+260|Wystarczy do pomiaru. Pojemność zostanie obliczona po odłączeniu.
+261|brak pomiaru: poniżej 15 %
+262|brak pomiaru: zapis przerwany
+263|brak pomiaru: nieprawdopodobne wartości

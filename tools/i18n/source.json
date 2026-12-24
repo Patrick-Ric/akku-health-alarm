@@ -1063,24 +1063,6 @@ null,
 ],
 [
 "s",
-"channel_hints",
-null,
-"Hints"
-],
-[
-"s",
-"hint_capacity_title",
-null,
-"Battery capacity only %d %%"
-],
-[
-"s",
-"hint_capacity_text",
-null,
-"The battery holds only about %1$s of %2$s. A replacement may be worth it."
-],
-[
-"s",
 "sessions_count",
 null,
 "Charges"

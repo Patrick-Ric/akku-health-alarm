@@ -175,93 +175,90 @@
 174|%s ciklus
 175|Kapacitás az idő múlásával
 176|Aktuális értékek
-177|Tippek
-178|Az akku kapacitása már csak %d %%
-179|Az akku már csak kb. %1$s-t tárol a(z) %2$s-ből. A csere megérheti.
-180|Töltések
-181|Koppints egy keretes értékre a görbéjéhez.
-182|Ez a telefon a töltésszámlálót csak a százalékból számolja, ezért az nem mutatja a kopást. Az alkalmazás ezért maga méri a töltőáramot; ez kevésbé pontos.
-183|teli
-184|Az alkalmazás nem volt aktív · %s
-185|Megbízhatóság
-186|Kész
-187|Ezenkívül a(z) %s esetén:
-188|Általában:
-189|Beállítások megnyitása
-190|Ez az oldal nem létezik a telefonodon. Megnyílt az alkalmazás adatlapja; kövesd a fenti lépéseket.
-191|További segítség a telefonodhoz (másolható link):
-192|Link másolva
-193|A(z) %s telefonokhoz még néhány beállítás kell.
-194|Megtekintés
-195|Kész
-196|Engedélyezd az automatikus indítást az Akku Health Alarm számára.
-197|Beállítások → Alkalmazások → Akku Health Alarm → Energiatakarékosság: „Nincs korlátozás”.
-198|A legutóbbi alkalmazások nézetben tartsd nyomva az alkalmazást, és koppints a lakatra.
-199|Telefonkezelő → Alkalmazásindítás: állítsd az Akku Health Alarmot „Kézi kezelés” módra, és kapcsold be mindhárom kapcsolót.
-200|Régebbi telefonok: Telefonkezelő → „Tisztítás zárolt képernyőn” vagy „Védett alkalmazások”: ne engedd bezárni az Akku Health Alarmot.
-201|A legutóbbi alkalmazások nézetben húzd lefelé az alkalmazást, amíg meg nem jelenik egy lakat.
-202|Beállítások → Akkumulátor → Háttérhasználati korlátok → „Soha nem alvó alkalmazások” → add hozzá az Akku Health Alarmot.
-203|A legutóbbi alkalmazások nézetben koppints az alkalmazás ikonjára, és válaszd az „Alkalmazás zárolása” lehetőséget.
-204|Beállítások → Alkalmazások → Akku Health Alarm → Akkumulátor: engedélyezd az automatikus indítást és a háttértevékenységet.
-205|Kapcsold ki a „Fagyasztás a háttérben” és a „Rendellenes alkalmazások optimalizálása” lehetőséget.
+177|Töltések
+178|Koppints egy keretes értékre a görbéjéhez.
+179|Ez a telefon a töltésszámlálót csak a százalékból számolja, ezért az nem mutatja a kopást. Az alkalmazás ezért maga méri a töltőáramot; ez kevésbé pontos.
+180|teli
+181|Az alkalmazás nem volt aktív · %s
+182|Megbízhatóság
+183|Kész
+184|Ezenkívül a(z) %s esetén:
+185|Általában:
+186|Beállítások megnyitása
+187|Ez az oldal nem létezik a telefonodon. Megnyílt az alkalmazás adatlapja; kövesd a fenti lépéseket.
+188|További segítség a telefonodhoz (másolható link):
+189|Link másolva
+190|A(z) %s telefonokhoz még néhány beállítás kell.
+191|Megtekintés
+192|Kész
+193|Engedélyezd az automatikus indítást az Akku Health Alarm számára.
+194|Beállítások → Alkalmazások → Akku Health Alarm → Energiatakarékosság: „Nincs korlátozás”.
+195|A legutóbbi alkalmazások nézetben tartsd nyomva az alkalmazást, és koppints a lakatra.
+196|Telefonkezelő → Alkalmazásindítás: állítsd az Akku Health Alarmot „Kézi kezelés” módra, és kapcsold be mindhárom kapcsolót.
+197|Régebbi telefonok: Telefonkezelő → „Tisztítás zárolt képernyőn” vagy „Védett alkalmazások”: ne engedd bezárni az Akku Health Alarmot.
+198|A legutóbbi alkalmazások nézetben húzd lefelé az alkalmazást, amíg meg nem jelenik egy lakat.
+199|Beállítások → Akkumulátor → Háttérhasználati korlátok → „Soha nem alvó alkalmazások” → add hozzá az Akku Health Alarmot.
+200|A legutóbbi alkalmazások nézetben koppints az alkalmazás ikonjára, és válaszd az „Alkalmazás zárolása” lehetőséget.
+201|Beállítások → Alkalmazások → Akku Health Alarm → Akkumulátor: engedélyezd az automatikus indítást és a háttértevékenységet.
+202|Kapcsold ki a „Fagyasztás a háttérben” és a „Rendellenes alkalmazások optimalizálása” lehetőséget.
+203|Zárold az alkalmazást a legutóbbi alkalmazások nézetben.
+204|i Manager → Alkalmazáskezelő → Automatikus indítás: kapcsold be az Akku Health Alarmot.
+205|Beállítások → Akkumulátor → Magas háttérfogyasztás: engedélyezd az Akku Health Alarmot.
 206|Zárold az alkalmazást a legutóbbi alkalmazások nézetben.
-207|i Manager → Alkalmazáskezelő → Automatikus indítás: kapcsold be az Akku Health Alarmot.
-208|Beállítások → Akkumulátor → Magas háttérfogyasztás: engedélyezd az Akku Health Alarmot.
+207|Beállítások → Akkumulátor → Akkumulátor-optimalizálás: állítsd az Akku Health Alarmot „Nincs optimalizálás” értékre.
+208|Beállítások → Akkumulátor → kapcsold ki a speciális optimalizálást.
 209|Zárold az alkalmazást a legutóbbi alkalmazások nézetben.
-210|Beállítások → Akkumulátor → Akkumulátor-optimalizálás: állítsd az Akku Health Alarmot „Nincs optimalizálás” értékre.
-211|Beállítások → Akkumulátor → kapcsold ki a speciális optimalizálást.
-212|Zárold az alkalmazást a legutóbbi alkalmazások nézetben.
-213|Ha a telefonon van Motorola „Background app management” lista: kapcsold be ott az Akku Health Alarmot. A beállítások keresője találja meg leggyorsabban.
-214|Ha lehet, zárold az alkalmazást a legutóbbi alkalmazások nézetben.
-215|Ha van „Automatikus indítás” beállítás: engedélyezd az Akku Health Alarm számára.
-216|Ha lehet, zárold az alkalmazást a legutóbbi alkalmazások nézetben.
-217|hanggal
-218|némán · éjszakai csend
-219|csak rezgés · telefon némítva
-220|némán · telefon némítva
-221|csak értesítés · hang és beszéd ki
-222|hang sikertelen
-223|Első riasztás: %1$s
-224|Utolsó ismétlés %1$s: %2$s
-225|képernyő be
-226|képernyő ki
-227|értesítési hangerő %1$d/%2$d
-228|ébresztő hangerő %1$d/%2$d
-229|Ne zavarjanak be
-230|hangfókusz elutasítva
-231|lejátszva %1$s mp
-232|korán leállt: %1$s / %2$s mp
-233|megszakítva %1$s mp után
-234|lejátszási hiba %1$s
-235|a lejátszás nem fejeződött be
-236|semmi sem szólt
-237|Nyelv
-238|A telefon nyelve
-239|Megjelenés
-240|Rendszer
-241|Világos
-242|Sötét
-243|Minden be van állítva
-244|Ezeket a lépéseket elvégeztem
-245|Kevesebb
-246|Több
-247|Alapértelmezett
-248|%d. gyorsválasztás
-249|%d. gyorsválasztás módosítása
-250|Aktuális tartomány átvétele
-251|Visszaállítás
-252|Tartsd nyomva a gombot a módosításhoz
-253|Riasztás ismétlése
-254|Egyszer
-255|%d mp
-256|Akkuról, kikapcsolt képernyővel az Android ezt csak kb. 9 percenként engedi.
-257|Következő riasztás: %s múlva
-258|eddig: %s
-259|Töltés folyamatban
-260|%s óta
-261|eddig kb. %s töltődött
-262|Még %d %% a kapacitásméréshez. A mérés kihúzáskor történik.
-263|Elég a méréshez. A kapacitást kihúzáskor számolja ki.
-264|nincs mérés: 15 % alatt
-265|nincs mérés: a rögzítés megszakadt
-266|nincs mérés: valószínűtlen értékek
+210|Ha a telefonon van Motorola „Background app management” lista: kapcsold be ott az Akku Health Alarmot. A beállítások keresője találja meg leggyorsabban.
+211|Ha lehet, zárold az alkalmazást a legutóbbi alkalmazások nézetben.
+212|Ha van „Automatikus indítás” beállítás: engedélyezd az Akku Health Alarm számára.
+213|Ha lehet, zárold az alkalmazást a legutóbbi alkalmazások nézetben.
+214|hanggal
+215|némán · éjszakai csend
+216|csak rezgés · telefon némítva
+217|némán · telefon némítva
+218|csak értesítés · hang és beszéd ki
+219|hang sikertelen
+220|Első riasztás: %1$s
+221|Utolsó ismétlés %1$s: %2$s
+222|képernyő be
+223|képernyő ki
+224|értesítési hangerő %1$d/%2$d
+225|ébresztő hangerő %1$d/%2$d
+226|Ne zavarjanak be
+227|hangfókusz elutasítva
+228|lejátszva %1$s mp
+229|korán leállt: %1$s / %2$s mp
+230|megszakítva %1$s mp után
+231|lejátszási hiba %1$s
+232|a lejátszás nem fejeződött be
+233|semmi sem szólt
+234|Nyelv
+235|A telefon nyelve
+236|Megjelenés
+237|Rendszer
+238|Világos
+239|Sötét
+240|Minden be van állítva
+241|Ezeket a lépéseket elvégeztem
+242|Kevesebb
+243|Több
+244|Alapértelmezett
+245|%d. gyorsválasztás
+246|%d. gyorsválasztás módosítása
+247|Aktuális tartomány átvétele
+248|Visszaállítás
+249|Tartsd nyomva a gombot a módosításhoz
+250|Riasztás ismétlése
+251|Egyszer
+252|%d mp
+253|Akkuról, kikapcsolt képernyővel az Android ezt csak kb. 9 percenként engedi.
+254|Következő riasztás: %s múlva
+255|eddig: %s
+256|Töltés folyamatban
+257|%s óta
+258|eddig kb. %s töltődött
+259|Még %d %% a kapacitásméréshez. A mérés kihúzáskor történik.
+260|Elég a méréshez. A kapacitást kihúzáskor számolja ki.
+261|nincs mérés: 15 % alatt
+262|nincs mérés: a rögzítés megszakadt
+263|nincs mérés: valószínűtlen értékek

@@ -181,9 +181,6 @@
     <string name="session_cycles">%s cycli</string>
     <string name="capacity_trend">Capaciteit in de loop van de tijd</string>
     <string name="measures_title">Actuele waarden</string>
-    <string name="channel_hints">Tips</string>
-    <string name="hint_capacity_title">Accucapaciteit nog maar %d %%</string>
-    <string name="hint_capacity_text">De accu bevat nog maar ongeveer %1$s van %2$s. Vervangen kan de moeite waard zijn.</string>
     <string name="sessions_count">Laadbeurten</string>
     <string name="measures_hint">Tik op een omkaderde waarde om de curve te zien.</string>
     <string name="health_counter_from_level">Deze telefoon berekent zijn ladingsteller alleen uit het percentage, dus de teller kan geen slijtage tonen. De app meet daarom zelf de laadstroom; dat is minder nauwkeurig.</string>

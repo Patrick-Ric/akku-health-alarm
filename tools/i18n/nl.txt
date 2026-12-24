@@ -175,93 +175,90 @@
 174|%s cycli
 175|Capaciteit in de loop van de tijd
 176|Actuele waarden
-177|Tips
-178|Accucapaciteit nog maar %d %%
-179|De accu bevat nog maar ongeveer %1$s van %2$s. Vervangen kan de moeite waard zijn.
-180|Laadbeurten
-181|Tik op een omkaderde waarde om de curve te zien.
-182|Deze telefoon berekent zijn ladingsteller alleen uit het percentage, dus de teller kan geen slijtage tonen. De app meet daarom zelf de laadstroom; dat is minder nauwkeurig.
-183|vol
-184|App niet actief · %s
-185|Betrouwbaarheid
-186|Klaar
-187|Extra voor %s:
-188|Algemeen:
-189|Instellingen openen
-190|Deze pagina bestaat niet op je telefoon. De app-info is geopend; volg de stappen hierboven.
-191|Meer hulp voor je telefoon (link om te kopiëren):
-192|Link gekopieerd
-193|Telefoons van %s hebben nog wat instellingen nodig.
-194|Bekijken
-195|Klaar
-196|Sta automatisch starten toe voor Akku Health Alarm.
-197|Instellingen → Apps → Akku Health Alarm → Batterijbesparing: "Geen beperkingen".
-198|Houd in het overzicht van recente apps de app ingedrukt en tik op het slot.
-199|Telefoonbeheer → App starten: zet Akku Health Alarm op "Handmatig beheren" en schakel alle drie de schakelaars in.
-200|Oudere telefoons: Telefoonbeheer → "Opschonen bij vergrendeld scherm" of "Beschermde apps": laat Akku Health Alarm niet sluiten.
-201|Trek in het overzicht van recente apps de app omlaag tot er een slot verschijnt.
-202|Instellingen → Batterij → Limieten voor achtergrondgebruik → "Apps die nooit slapen" → voeg Akku Health Alarm toe.
-203|Tik in het overzicht van recente apps op het app-pictogram en kies "Deze app vergrendelen".
-204|Instellingen → Apps → Akku Health Alarm → Batterij: sta automatisch starten en achtergrondactiviteit toe.
-205|Schakel "Bevriezen op de achtergrond" en "Abnormale apps optimaliseren" uit.
+177|Laadbeurten
+178|Tik op een omkaderde waarde om de curve te zien.
+179|Deze telefoon berekent zijn ladingsteller alleen uit het percentage, dus de teller kan geen slijtage tonen. De app meet daarom zelf de laadstroom; dat is minder nauwkeurig.
+180|vol
+181|App niet actief · %s
+182|Betrouwbaarheid
+183|Klaar
+184|Extra voor %s:
+185|Algemeen:
+186|Instellingen openen
+187|Deze pagina bestaat niet op je telefoon. De app-info is geopend; volg de stappen hierboven.
+188|Meer hulp voor je telefoon (link om te kopiëren):
+189|Link gekopieerd
+190|Telefoons van %s hebben nog wat instellingen nodig.
+191|Bekijken
+192|Klaar
+193|Sta automatisch starten toe voor Akku Health Alarm.
+194|Instellingen → Apps → Akku Health Alarm → Batterijbesparing: "Geen beperkingen".
+195|Houd in het overzicht van recente apps de app ingedrukt en tik op het slot.
+196|Telefoonbeheer → App starten: zet Akku Health Alarm op "Handmatig beheren" en schakel alle drie de schakelaars in.
+197|Oudere telefoons: Telefoonbeheer → "Opschonen bij vergrendeld scherm" of "Beschermde apps": laat Akku Health Alarm niet sluiten.
+198|Trek in het overzicht van recente apps de app omlaag tot er een slot verschijnt.
+199|Instellingen → Batterij → Limieten voor achtergrondgebruik → "Apps die nooit slapen" → voeg Akku Health Alarm toe.
+200|Tik in het overzicht van recente apps op het app-pictogram en kies "Deze app vergrendelen".
+201|Instellingen → Apps → Akku Health Alarm → Batterij: sta automatisch starten en achtergrondactiviteit toe.
+202|Schakel "Bevriezen op de achtergrond" en "Abnormale apps optimaliseren" uit.
+203|Vergrendel de app in het overzicht van recente apps.
+204|i Manager → App-beheer → Automatisch starten: schakel Akku Health Alarm in.
+205|Instellingen → Batterij → Hoog stroomverbruik op de achtergrond: sta Akku Health Alarm toe.
 206|Vergrendel de app in het overzicht van recente apps.
-207|i Manager → App-beheer → Automatisch starten: schakel Akku Health Alarm in.
-208|Instellingen → Batterij → Hoog stroomverbruik op de achtergrond: sta Akku Health Alarm toe.
+207|Instellingen → Batterij → Batterijoptimalisatie: zet Akku Health Alarm op "Niet optimaliseren".
+208|Instellingen → Batterij → schakel geavanceerde optimalisatie uit.
 209|Vergrendel de app in het overzicht van recente apps.
-210|Instellingen → Batterij → Batterijoptimalisatie: zet Akku Health Alarm op "Niet optimaliseren".
-211|Instellingen → Batterij → schakel geavanceerde optimalisatie uit.
-212|Vergrendel de app in het overzicht van recente apps.
-213|Als de telefoon de Motorola-lijst "Background app management" heeft: zet daar Akku Health Alarm aan. De zoekfunctie in de instellingen vindt hem het snelst.
-214|Vergrendel indien mogelijk de app in het overzicht van recente apps.
-215|Als er een instelling "Automatisch starten" is: sta die toe voor Akku Health Alarm.
-216|Vergrendel indien mogelijk de app in het overzicht van recente apps.
-217|met geluid
-218|stil · nachtrust
-219|alleen trillen · telefoon op stil
-220|stil · telefoon op stil
-221|alleen melding · geluid en stem uit
-222|geluid mislukt
-223|Eerste alarm: %1$s
-224|Laatste herhaling %1$s: %2$s
-225|scherm aan
-226|scherm uit
-227|meldingsvolume %1$d/%2$d
-228|alarmvolume %1$d/%2$d
-229|Niet storen aan
-230|audiofocus geweigerd
-231|afgespeeld %1$s s
-232|te vroeg gestopt: %1$s van %2$s s
-233|onderbroken na %1$s s
-234|afspeelfout %1$s
-235|afspelen eindigde niet
-236|niets afgespeeld
-237|Taal
-238|Taal van de telefoon
-239|Weergave
-240|Systeem
-241|Licht
-242|Donker
-243|Alles ingesteld
-244|Ik heb deze stappen gedaan
-245|Minder
-246|Meer
-247|Standaard
-248|Snelkeuze %d
-249|Snelkeuze %d aanpassen
-250|Huidig bereik overnemen
-251|Herstellen
-252|Houd een knop ingedrukt om hem aan te passen
-253|Alarm herhalen
-254|Eén keer
-255|%d s
-256|Op accu met scherm uit staat Android dit maar ongeveer elke 9 minuten toe.
-257|Volgend alarm over %s
-258|tot %s
-259|Laden bezig
-260|sinds %s
-261|tot nu toe ongeveer %s geladen
-262|Nog %d %% tot een capaciteitsmeting. Gemeten wordt bij het loskoppelen.
-263|Genoeg voor een meting. De capaciteit wordt berekend bij het loskoppelen.
-264|geen meting: onder 15 %
-265|geen meting: opname onderbroken
-266|geen meting: waarden onwaarschijnlijk
+210|Als de telefoon de Motorola-lijst "Background app management" heeft: zet daar Akku Health Alarm aan. De zoekfunctie in de instellingen vindt hem het snelst.
+211|Vergrendel indien mogelijk de app in het overzicht van recente apps.
+212|Als er een instelling "Automatisch starten" is: sta die toe voor Akku Health Alarm.
+213|Vergrendel indien mogelijk de app in het overzicht van recente apps.
+214|met geluid
+215|stil · nachtrust
+216|alleen trillen · telefoon op stil
+217|stil · telefoon op stil
+218|alleen melding · geluid en stem uit
+219|geluid mislukt
+220|Eerste alarm: %1$s
+221|Laatste herhaling %1$s: %2$s
+222|scherm aan
+223|scherm uit
+224|meldingsvolume %1$d/%2$d
+225|alarmvolume %1$d/%2$d
+226|Niet storen aan
+227|audiofocus geweigerd
+228|afgespeeld %1$s s
+229|te vroeg gestopt: %1$s van %2$s s
+230|onderbroken na %1$s s
+231|afspeelfout %1$s
+232|afspelen eindigde niet
+233|niets afgespeeld
+234|Taal
+235|Taal van de telefoon
+236|Weergave
+237|Systeem
+238|Licht
+239|Donker
+240|Alles ingesteld
+241|Ik heb deze stappen gedaan
+242|Minder
+243|Meer
+244|Standaard
+245|Snelkeuze %d
+246|Snelkeuze %d aanpassen
+247|Huidig bereik overnemen
+248|Herstellen
+249|Houd een knop ingedrukt om hem aan te passen
+250|Alarm herhalen
+251|Eén keer
+252|%d s
+253|Op accu met scherm uit staat Android dit maar ongeveer elke 9 minuten toe.
+254|Volgend alarm over %s
+255|tot %s
+256|Laden bezig
+257|sinds %s
+258|tot nu toe ongeveer %s geladen
+259|Nog %d %% tot een capaciteitsmeting. Gemeten wordt bij het loskoppelen.
+260|Genoeg voor een meting. De capaciteit wordt berekend bij het loskoppelen.
+261|geen meting: onder 15 %
+262|geen meting: opname onderbroken
+263|geen meting: waarden onwaarschijnlijk

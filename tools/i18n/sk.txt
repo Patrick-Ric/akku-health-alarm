@@ -179,93 +179,90 @@
 174|%s cyklov
 175|Kapacita v čase
 176|Aktuálne hodnoty
-177|Tipy
-178|Kapacita batérie len %d %%
-179|Batéria už pojme len asi %1$s z %2$s. Výmena sa môže oplatiť.
-180|Nabíjania
-181|Ťukni na orámovanú hodnotu a uvidíš jej krivku.
-182|Tento telefón počíta počítadlo nabitia len z percent, takže počítadlo nemôže ukázať opotrebenie. Aplikácia preto sama meria nabíjací prúd; je to menej presné.
-183|plná
-184|Aplikácia neaktívna · %s
-185|Spoľahlivosť
-186|Hotovo
-187|Navyše pre %s:
-188|Všeobecne:
-189|Otvoriť nastavenia
-190|Táto stránka v tvojom telefóne neexistuje. Otvorili sa informácie o aplikácii; postupuj podľa krokov vyššie.
-191|Ďalšia pomoc pre tvoj telefón (odkaz na skopírovanie):
-192|Odkaz skopírovaný
-193|Telefóny %s potrebujú ešte niekoľko nastavení.
-194|Zobraziť
-195|Hotovo
-196|Povoľ automatické spúšťanie pre Akku Health Alarm.
-197|Nastavenia → Aplikácie → Akku Health Alarm → Šetrič batérie: „Bez obmedzení“.
-198|V prehľade posledných aplikácií podrž aplikáciu a ťukni na zámok.
-199|Správca telefónu → Spúšťanie aplikácií: nastav Akku Health Alarm na „Spravovať ručne“ a zapni všetky tri prepínače.
-200|Staršie telefóny: Správca telefónu → „Čistenie pri zamknutej obrazovke“ alebo „Chránené aplikácie“: nenechaj Akku Health Alarm zatvárať.
-201|V prehľade posledných aplikácií stiahni aplikáciu nadol, kým sa neobjaví zámok.
-202|Nastavenia → Batéria → Limity používania na pozadí → „Nikdy neuspávané aplikácie“ → pridaj Akku Health Alarm.
-203|V prehľade posledných aplikácií ťukni na ikonu aplikácie a zvoľ „Zamknúť túto aplikáciu“.
-204|Nastavenia → Aplikácie → Akku Health Alarm → Batéria: povoľ automatické spúšťanie a činnosť na pozadí.
-205|Vypni „Zmraziť na pozadí“ a „Optimalizovať neobvyklé aplikácie“.
+177|Nabíjania
+178|Ťukni na orámovanú hodnotu a uvidíš jej krivku.
+179|Tento telefón počíta počítadlo nabitia len z percent, takže počítadlo nemôže ukázať opotrebenie. Aplikácia preto sama meria nabíjací prúd; je to menej presné.
+180|plná
+181|Aplikácia neaktívna · %s
+182|Spoľahlivosť
+183|Hotovo
+184|Navyše pre %s:
+185|Všeobecne:
+186|Otvoriť nastavenia
+187|Táto stránka v tvojom telefóne neexistuje. Otvorili sa informácie o aplikácii; postupuj podľa krokov vyššie.
+188|Ďalšia pomoc pre tvoj telefón (odkaz na skopírovanie):
+189|Odkaz skopírovaný
+190|Telefóny %s potrebujú ešte niekoľko nastavení.
+191|Zobraziť
+192|Hotovo
+193|Povoľ automatické spúšťanie pre Akku Health Alarm.
+194|Nastavenia → Aplikácie → Akku Health Alarm → Šetrič batérie: „Bez obmedzení“.
+195|V prehľade posledných aplikácií podrž aplikáciu a ťukni na zámok.
+196|Správca telefónu → Spúšťanie aplikácií: nastav Akku Health Alarm na „Spravovať ručne“ a zapni všetky tri prepínače.
+197|Staršie telefóny: Správca telefónu → „Čistenie pri zamknutej obrazovke“ alebo „Chránené aplikácie“: nenechaj Akku Health Alarm zatvárať.
+198|V prehľade posledných aplikácií stiahni aplikáciu nadol, kým sa neobjaví zámok.
+199|Nastavenia → Batéria → Limity používania na pozadí → „Nikdy neuspávané aplikácie“ → pridaj Akku Health Alarm.
+200|V prehľade posledných aplikácií ťukni na ikonu aplikácie a zvoľ „Zamknúť túto aplikáciu“.
+201|Nastavenia → Aplikácie → Akku Health Alarm → Batéria: povoľ automatické spúšťanie a činnosť na pozadí.
+202|Vypni „Zmraziť na pozadí“ a „Optimalizovať neobvyklé aplikácie“.
+203|Zamkni aplikáciu v prehľade posledných aplikácií.
+204|i Manager → Správca aplikácií → Automatické spúšťanie: zapni Akku Health Alarm.
+205|Nastavenia → Batéria → Vysoká spotreba na pozadí: povoľ Akku Health Alarm.
 206|Zamkni aplikáciu v prehľade posledných aplikácií.
-207|i Manager → Správca aplikácií → Automatické spúšťanie: zapni Akku Health Alarm.
-208|Nastavenia → Batéria → Vysoká spotreba na pozadí: povoľ Akku Health Alarm.
+207|Nastavenia → Batéria → Optimalizácia batérie: nastav Akku Health Alarm na „Neoptimalizovať“.
+208|Nastavenia → Batéria → vypni pokročilú optimalizáciu.
 209|Zamkni aplikáciu v prehľade posledných aplikácií.
-210|Nastavenia → Batéria → Optimalizácia batérie: nastav Akku Health Alarm na „Neoptimalizovať“.
-211|Nastavenia → Batéria → vypni pokročilú optimalizáciu.
-212|Zamkni aplikáciu v prehľade posledných aplikácií.
-213|Ak má telefón zoznam Motorola „Background app management“: zapni tam Akku Health Alarm. Najrýchlejšie ho nájde vyhľadávanie v nastaveniach.
-214|Ak je to možné, zamkni aplikáciu v prehľade posledných aplikácií.
-215|Ak existuje nastavenie „Automatické spúšťanie“: povoľ ho pre Akku Health Alarm.
-216|Ak je to možné, zamkni aplikáciu v prehľade posledných aplikácií.
-217|so zvukom
-218|ticho · nočný pokoj
-219|len vibrácie · telefón stlmený
-220|ticho · telefón stlmený
-221|len upozornenie · zvuk a hlas vyp.
-222|zvuk zlyhal
-223|Prvý alarm: %1$s
-224|Posledné opakovanie %1$s: %2$s
-225|obrazovka zapnutá
-226|obrazovka vypnutá
-227|hlasitosť upozornení %1$d/%2$d
-228|hlasitosť budíka %1$d/%2$d
-229|Nerušiť zapnuté
-230|zvukový fokus odmietnutý
-231|prehrané %1$s s
-232|predčasne ukončené: %1$s z %2$s s
-233|prerušené po %1$s s
-234|chyba prehrávania %1$s
-235|prehrávanie neskončilo
-236|nič sa neprehralo
-237|Jazyk
-238|Jazyk telefónu
-239|Vzhľad
-240|Systém
-241|Svetlý
-242|Tmavý
-243|Všetko nastavené
-244|Tieto kroky mám hotové
-245|Menej
-246|Viac
-247|Štandard
-248|Rýchla voľba %d
-249|Upraviť rýchlu voľbu %d
-250|Prevziať aktuálny rozsah
-251|Obnoviť
-252|Podrž tlačidlo a uprav ho
-253|Opakovať alarm
-254|Raz
-255|%d s
-256|Na batérii so zhasnutým displejom to Android povolí len asi každých 9 minút.
-257|Ďalší alarm o %s
-258|do %s
-259|Prebieha nabíjanie
-260|od %s
-261|zatiaľ nabité asi %s
-262|Ešte %d %% do merania kapacity. Meria sa pri odpojení.
-263|Dosť na meranie. Kapacita sa vypočíta pri odpojení.
-264|bez merania: pod 15 %
-265|bez merania: záznam prerušený
-266|bez merania: nepravdepodobné hodnoty
+210|Ak má telefón zoznam Motorola „Background app management“: zapni tam Akku Health Alarm. Najrýchlejšie ho nájde vyhľadávanie v nastaveniach.
+211|Ak je to možné, zamkni aplikáciu v prehľade posledných aplikácií.
+212|Ak existuje nastavenie „Automatické spúšťanie“: povoľ ho pre Akku Health Alarm.
+213|Ak je to možné, zamkni aplikáciu v prehľade posledných aplikácií.
+214|so zvukom
+215|ticho · nočný pokoj
+216|len vibrácie · telefón stlmený
+217|ticho · telefón stlmený
+218|len upozornenie · zvuk a hlas vyp.
+219|zvuk zlyhal
+220|Prvý alarm: %1$s
+221|Posledné opakovanie %1$s: %2$s
+222|obrazovka zapnutá
+223|obrazovka vypnutá
+224|hlasitosť upozornení %1$d/%2$d
+225|hlasitosť budíka %1$d/%2$d
+226|Nerušiť zapnuté
+227|zvukový fokus odmietnutý
+228|prehrané %1$s s
+229|predčasne ukončené: %1$s z %2$s s
+230|prerušené po %1$s s
+231|chyba prehrávania %1$s
+232|prehrávanie neskončilo
+233|nič sa neprehralo
+234|Jazyk
+235|Jazyk telefónu
+236|Vzhľad
+237|Systém
+238|Svetlý
+239|Tmavý
+240|Všetko nastavené
+241|Tieto kroky mám hotové
+242|Menej
+243|Viac
+244|Štandard
+245|Rýchla voľba %d
+246|Upraviť rýchlu voľbu %d
+247|Prevziať aktuálny rozsah
+248|Obnoviť
+249|Podrž tlačidlo a uprav ho
+250|Opakovať alarm
+251|Raz
+252|%d s
+253|Na batérii so zhasnutým displejom to Android povolí len asi každých 9 minút.
+254|Ďalší alarm o %s
+255|do %s
+256|Prebieha nabíjanie
+257|od %s
+258|zatiaľ nabité asi %s
+259|Ešte %d %% do merania kapacity. Meria sa pri odpojení.
+260|Dosť na meranie. Kapacita sa vypočíta pri odpojení.
+261|bez merania: pod 15 %
+262|bez merania: záznam prerušený
+263|bez merania: nepravdepodobné hodnoty
